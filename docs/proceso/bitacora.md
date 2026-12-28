@@ -168,3 +168,17 @@ Regla de `main` creada. Evidencias del cierre de la preparación en
 
 **Siguiente.** Capturas de pantalla del cierre de la preparación; configurar Orca y probar el conector de
 Trello en una sesión de agente; decidir si el contrato OpenAPI se escribe a mano; Sprint 0.
+
+---
+
+## 2026-12-28 — Fase de preparación: solo GitHub
+
+**Participantes:** Product Owner, Claude.
+
+**Decisión.** Se deja de usar el espejo en GitLab: el repositorio es solo GitHub. Enviar cada cambio a los
+dos remotos complicaba los push (GitLab pedía otra autenticación) sin aportar nada al proceso. El repositorio
+de GitLab queda en el commit `8529188` y ya no se actualiza.
+
+**Resultado.** `git push` va solo a GitHub. Se quitaron las menciones a GitLab de `plan.md`,
+`docs/proceso/equipo.md` y las evidencias. Las entradas anteriores de esta bitácora se mantienen como estaban.
+

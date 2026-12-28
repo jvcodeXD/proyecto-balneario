@@ -86,7 +86,7 @@ Una historia de usuario está terminada cuando:
 |---|---|
 | Agentes de desarrollo | Claude Code (modelos Opus y Sonnet según el rol) |
 | Coordinación de agentes | Orca (un *worktree* por tarea) |
-| Control de versiones | Git, GitHub (repositorio principal), GitLab (espejo) |
+| Control de versiones | Git y GitHub |
 | Tablero Scrum | Trello (una tarjeta por historia de usuario, enlazada a su issue) |
 | Contrato y documentación de la API | OpenAPI 3, Swagger UI |
 | Pruebas | Jest (unitarias), Bruno (API), Playwright (end-to-end) |
