@@ -1,0 +1,28 @@
+# Dependencias y compilados
+node_modules/
+dist/
+coverage/
+
+# Variables de entorno (se versiona solo .env.example)
+.env
+.env.*
+!.env.example
+
+# Pruebas
+pruebas/e2e/test-results/
+pruebas/e2e/playwright-report/
+pruebas/e2e/.cache/
+
+# Archivos subidos y logs
+uploads/
+logs/
+*.log
+
+# Editor y sistema
+.vscode/*
+!.vscode/extensions.json
+.idea/
+.DS_Store
+
+# Configuración local de Claude Code (los skills y CLAUDE.md sí se versionan)
+.claude/settings.local.json

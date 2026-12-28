@@ -1,0 +1,119 @@
+# Bitácora del proceso de desarrollo
+
+Registro cronológico de las sesiones de trabajo: qué se hizo, qué se decidió y por qué.
+Cada entrada es breve; el detalle de cada decisión técnica va en `docs/decisiones/`.
+
+---
+
+## 2026-12-28 — Fase de preparación: planificación
+
+**Participantes:** Product Owner, Claude.
+
+**Contexto.** El sistema anterior funciona, pero se construyó sin patrones ni una organización
+uniforme: el código está ordenado por tipo de archivo y no por módulo, y la lógica de negocio está
+concentrada en servicios muy grandes. Se decide redesarrollarlo siguiendo la metodología que describe
+el Proyecto de Grado (Scrum, Cap. V).
+
+**Decisiones.**
+- Redesarrollo desde cero en un repo nuevo (`proyecto-balneario`). El código anterior se movió a
+  `sistema-anterior/` y solo se consulta como referencia.
+- El desarrollo lo realiza un equipo de agentes de IA coordinados con Orca, cada uno en su worktree.
+  Roles: Arquitecto, Dev Backend, Dev Frontend, Tester, Reviewer y Documentador. El Product Owner cumple
+  también el rol de Scrum Master. Máximo 3 agentes activos a la vez.
+- Cada rol se define como un skill en `.claude/skills/`, y las reglas comunes en `CLAUDE.md`.
+- Contrato de API con OpenAPI/Swagger; pruebas de API con Bruno y pruebas end-to-end con Playwright.
+- Repo público en GitHub (principal) y GitLab (espejo).
+- Integración continua (GitHub Actions) desde el Sprint 0: cada PR se verifica de forma automática,
+  sin depender de lo que reporte el agente; es gratuita en repos públicos. El despliegue continuo (CD)
+  queda para una fase posterior, cuando el sistema esté completo.
+- Todo el proceso se documenta en archivos `.md` dentro del repo.
+
+**Resultado.** `plan.md` y esta bitácora.
+
+**Siguiente.** Escribir `CLAUDE.md`, los 6 skills de rol y las plantillas de issue y PR.
+
+---
+
+## 2026-12-28 — Fase de preparación: reglas del equipo y roles
+
+**Participantes:** Product Owner, Claude.
+
+**Resultado.**
+- `CLAUDE.md`: reglas comunes para todos los agentes (arquitectura por módulos, reglas de negocio clave,
+  convenciones, comandos, DoD y lo que nunca se hace).
+- Seis skills de rol en `.claude/skills/`: `arquitecto`, `dev-backend`, `dev-frontend`, `tester`,
+  `reviewer` y `documentador`. Todos con la misma estructura (misión, entrada, carpetas permitidas,
+  pasos, salida, cuándo termina, qué hacer si se bloquea) y solo se invocan a mano.
+
+**Decisiones.**
+- Las entidades y migraciones las escribe el Dev Backend; el Arquitecto describe el cambio en el issue.
+- El frontend puede avanzar antes que el backend usando un servidor simulado generado desde `openapi.yaml`.
+- El Reviewer solo comenta: todos los agentes publican con la misma cuenta de GitHub, que no puede
+  aprobar sus propios PRs; la aprobación y el merge los hace el Product Owner.
+- La especificación se extrae a `docs/especificacion/` dentro del repo: los worktrees no ven el documento
+  de tesis, y el documento no se publica.
+
+**Siguiente.** Plantillas de issue y PR, `docs/proceso/equipo.md` y `docs/especificacion/`.
+
+---
+
+## 2026-12-28 — Fase de preparación: especificación
+
+**Participantes:** Product Owner, Claude.
+
+**Resultado.** `docs/especificacion/`, extraída del Proyecto de Grado: requerimientos (RF y RNF),
+28 historias de usuario con puntos y sprint, 20 casos de uso (detalle de los de prioridad Alta),
+37 reglas de negocio numeradas con su origen, modelo de datos e interfaces.
+
+**Decisiones.**
+- La especificación se puede cambiar y ampliar, siempre por PR aprobado por el Product Owner y con una
+  migración nueva si cambia el modelo de datos (proceso en `docs/especificacion/README.md`).
+- Los vacíos encontrados no se resolvieron por suposición: quedaron como preguntas abiertas (P-01 a P-05),
+  entre ellas que la confirmación de reservas y su liberación automática no tienen HU.
+
+**Siguiente.** Responder las preguntas abiertas; plantillas de issue y PR; `docs/proceso/equipo.md`.
+
+---
+
+## 2026-12-28 — Fase de preparación: respuestas del Product Owner
+
+**Participantes:** Product Owner, Claude.
+
+**Decisiones** (detalle en `docs/especificacion/preguntas-abiertas.md`):
+- **P-01:** el Operador confirma la llegada de toda reserva y cobra el saldo; a los 30 minutos sin confirmar,
+  el sistema la libera solo si el adelanto es como máximo el 50 % del total.
+- **P-02:** horario de atención configurable por el Administrador; no se vende ni reserva fuera de él.
+- **P-03:** la tarifa es por hora; mínimo 1 hora, máximo configurable (3 horas por defecto).
+- **P-04:** el ambiente tiene un estado "En mantenimiento".
+- **P-05:** el Operador registra reservas presenciales con adelanto; la devolución sigue la regla del
+  proceso actual (solo si se cancela antes del inicio).
+
+**Resultado.** Especificación actualizada: 4 HU nuevas (HU-29 a HU-32), 4 RF nuevos, 4 CU nuevos, reglas
+RN-02, 03, 06a, 12, 27, 28, 28a, 28b, 37 y 38, y tabla `configuracion`. Se abrió
+`docs/proceso/cambios-documento.md` con lo que hay que llevar al Proyecto de Grado.
+
+**Siguiente.** Plantillas de issue y PR, `docs/proceso/equipo.md`, `git init` y repos en GitHub y GitLab.
+
+---
+
+## 2026-12-28 — Fase de preparación: modelos, Orca, plantillas y repositorio
+
+**Participantes:** Product Owner, Claude.
+
+**Decisiones.**
+- Todos los agentes son Claude Code. Modelo por rol: Opus para Arquitecto y Reviewer; Sonnet para
+  Dev Frontend, Tester y Documentador; el Dev Backend usa el modelo de la sesión (Sonnet por defecto,
+  Opus para el Sprint 0 y el núcleo de dominio del Sprint 2).
+- Orca con permisos en modo **Manual**: ningún agente se lanza con permisos sin confirmación.
+- Otros agentes (Gemini CLI, Antigravity, OpenCode) quedan para evaluar desde el Sprint 2, como segundo
+  Reviewer; no como developers, para no mezclar estilos de código.
+- Se detectó que Orca no documenta cómo evita choques de puertos entre worktrees: el Sprint 0 incluye
+  puertos y base de datos configurables por `.env` en cada worktree.
+- Nota: el comando `orca` del sistema es el lector de pantalla de GNOME, no la herramienta de agentes;
+  Orca ADE se instala aparte.
+
+**Resultado.** Plantillas de issue (historia de usuario, defecto) y de PR; `docs/proceso/equipo.md`;
+`.gitignore`, `README.md` y repositorio git local inicializado en `main`.
+
+**Siguiente.** Primer commit; crear los repos públicos en GitHub y GitLab; etiquetas, tablero y las 32 HU
+como issues.
