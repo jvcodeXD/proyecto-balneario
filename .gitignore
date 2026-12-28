@@ -26,3 +26,6 @@ logs/
 
 # Configuración local de Claude Code (los skills y CLAUDE.md sí se versionan)
 .claude/settings.local.json
+
+# Exportaciones sin limpiar (tienen datos personales)
+*-exportacion.json

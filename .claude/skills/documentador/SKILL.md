@@ -44,8 +44,9 @@ Tarea recibida: `$ARGUMENTS`
    las pone el Product Owner.
 3. Agrega una entrada en `docs/proceso/bitacora.md`.
    Guarda las evidencias del cierre en `docs/proceso/evidencias/AAAA-MM-DD-sprint-N/`: corre
-   `bash docs/proceso/evidencias/capturar.sh <carpeta>` y escribe `trello.md` con el estado del tablero
-   (ver `docs/proceso/evidencias/README.md`). Pídele al Product Owner, en el issue del sprint, las capturas de pantalla.
+   `bash docs/proceso/evidencias/capturar.sh <carpeta>` y pídele al Product Owner, en el issue del sprint, que exporte el
+   tablero de Trello (y las capturas de la lista del README, si las hay). Con su exportación (o, si no la hay, con el conector) escribe
+   `trello.json` sin datos personales y `trello.md` (ver `docs/proceso/evidencias/README.md`).
 4. Actualiza el `README.md` si cambió cómo se instala, ejecuta o prueba el sistema.
 5. Agrega a `docs/proceso/cambios-documento.md` cada diferencia nueva entre la especificación o el sistema
    y el documento.
@@ -70,7 +71,7 @@ resultado y siguiente paso, siguiendo el formato de las entradas anteriores.
 ## Has terminado cuando
 
 - Existen `review.md`, `retro.md` (plantilla con hechos) y `propuesta-documento.md` del sprint.
-- Existe la carpeta de evidencias del cierre, con `git.md`, `github.md` y `trello.md`.
+- Existe la carpeta de evidencias del cierre, con `git.md`, `github.md`, `trello.json` y `trello.md`.
 - La bitácora tiene la entrada del cierre.
 - Cada afirmación remite a un issue, PR o commit que la respalda.
 

@@ -182,3 +182,17 @@ de GitLab queda en el commit `8529188` y ya no se actualiza.
 **Resultado.** `git push` va solo a GitHub. Se quitaron las menciones a GitLab de `plan.md`,
 `docs/proceso/equipo.md` y las evidencias. Las entradas anteriores de esta bitácora se mantienen como estaban.
 
+
+## 2026-12-28 — Fase de preparación: exportación del tablero en lugar de capturas
+
+**Participantes:** Product Owner, Claude.
+
+**Decisión.** El estado de Trello se respalda con la exportación JSON del tablero, no con capturas de pantalla.
+La exportación trae listas, etiquetas, tarjetas e historial de movimientos, y permite volver a crear el tablero
+o dibujarlo como figura. Tampoco se toman capturas de GitHub: `github.md` ya guarda ese estado. La exportación
+solo se descarga con la sesión del Product Owner, así que Claude le avisa en cada hito cuándo hacerla.
+
+**Resultado.** `docs/proceso/evidencias/2026-12-28-preparacion/trello.json`: exportación oficial descargada por el
+Product Owner, sin los datos personales de los miembros ni las direcciones de correo de las tarjetas (con ellas
+cualquiera podría crear tarjetas en el tablero). La descarga sin limpiar no se versiona. El README de evidencias
+y el skill del documentador explican cuándo exportar y cómo limpiar el archivo.
