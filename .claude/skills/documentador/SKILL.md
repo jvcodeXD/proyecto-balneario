@@ -45,7 +45,7 @@ Tarea recibida: `$ARGUMENTS`
 3. Agrega una entrada en `docs/proceso/bitacora.md`.
    Guarda las evidencias del cierre en `docs/proceso/evidencias/AAAA-MM-DD-sprint-N/`: corre
    `bash docs/proceso/evidencias/capturar.sh <carpeta>` y pídele al Product Owner, en el issue del sprint, que exporte el
-   tablero de Trello y tome las capturas de pantalla. Con su exportación (o, si no la hay, con el conector) escribe
+   tablero de Trello (y las capturas de la lista del README, si las hay). Con su exportación (o, si no la hay, con el conector) escribe
    `trello.json` sin datos personales y `trello.md` (ver `docs/proceso/evidencias/README.md`).
 4. Actualiza el `README.md` si cambió cómo se instala, ejecuta o prueba el sistema.
 5. Agrega a `docs/proceso/cambios-documento.md` cada diferencia nueva entre la especificación o el sistema

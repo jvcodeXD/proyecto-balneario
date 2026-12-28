@@ -35,13 +35,12 @@ lista) o dibujarlo como figura. El historial no se recrea, pero queda guardado e
 
 ## Capturas de cada hito
 
-Nombre: `NN-herramienta-que-muestra.png`, en el orden en que aparecerían en el documento.
+Nombre: `NN-herramienta-que-muestra.png`, en el orden en que aparecerían en el documento. Trello no lleva
+capturas: su estado queda en `trello.json`.
 
 | Captura | Qué debe verse |
 |---|---|
-| `01-trello-tablero.png` | El tablero completo, con las cinco listas |
-| `02-trello-tarjeta.png` | Una tarjeta abierta: historia, puntos, etiquetas y enlace al issue |
-| `03-orca-agentes.png` | Orca con los worktrees de los agentes abiertos |
+| `01-orca-agentes.png` | Orca con los worktrees de los agentes abiertos |
 
 Desde el Sprint 1 se suman: un PR con la revisión del Reviewer, el check de CI en verde, Swagger UI y el
 reporte de Bruno y Playwright.
