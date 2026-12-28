@@ -26,10 +26,11 @@ La exportación solo se descarga con la sesión del Product Owner, así que Clau
 
 1. En el tablero: menú (⋯) → *Imprimir, exportar y compartir* → *Exportar como JSON*.
 2. Guarda el archivo descargado en la carpeta del hito como `trello-exportacion.json` (no se versiona tal cual).
-3. Claude le quita los datos personales de los miembros (nombres, usuarios, fotos, correos) y lo deja como
+3. Claude le quita los datos personales de los miembros (nombres, usuarios, fotos) y las direcciones de correo de
+   las tarjetas (con ellas cualquiera podría crear tarjetas en el tablero), y lo deja como
    `trello.json`, del que genera `trello.md`.
 
-Si no hay exportación, Claude arma `trello.json` con el conector de Trello (así se hizo en la preparación).
+Si no hay exportación, Claude arma `trello.json` con el conector de Trello.
 Con `trello.json`, Claude puede volver a crear el tablero con el conector (listas, etiquetas y tarjetas en su
 lista) o dibujarlo como figura. El historial no se recrea, pero queda guardado en el archivo.
 
