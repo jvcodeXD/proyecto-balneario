@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# Guarda el estado de git, GitHub y GitLab como evidencia en docs/proceso/evidencias/<carpeta>/.
+# Guarda el estado de git y GitHub como evidencia en docs/proceso/evidencias/<carpeta>/.
 # Uso (desde la raíz del repo): bash docs/proceso/evidencias/capturar.sh 2026-12-28-preparacion
 # Solo lee: no cambia nada en el repo remoto. El estado de Trello lo genera Claude con el conector (trello.md).
 set -euo pipefail
@@ -41,13 +41,13 @@ git fetch -q --all
 } > "$destino/git.md"
 
 {
-  echo "# GitHub y GitLab — estado al $fecha"
+  echo "# GitHub — estado al $fecha"
   echo
   echo "## Repositorio"
   echo
   gh repo view "$repo" --json url,visibility,defaultBranchRef \
     --jq '"- URL: \(.url)\n- Visibilidad: \(.visibility)\n- Rama principal: \(.defaultBranchRef.name)"'
-  echo "- Espejo en GitLab: último commit de main $(git ls-remote gitlab main | cut -c1-7) (GitHub: $(git ls-remote origin main | cut -c1-7))"
+  echo "- Último commit de main: $(git ls-remote origin main | cut -c1-7)"
   echo
   echo "## Reglas de la rama principal"
   echo

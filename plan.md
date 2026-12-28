@@ -92,7 +92,7 @@ proyecto-balneario/
 | Reglas del equipo | `CLAUDE.md` | Arquitectura, convenciones, DoD; su historial en git muestra lo que cambió en cada retrospectiva |
 | Roles | `.claude/skills/<rol>/SKILL.md` | Qué hace cada rol, qué puede tocar, cuándo termina |
 | Proceso | `docs/proceso/` | Bitácora, equipo, planning/review/retro de cada sprint |
-| Evidencias | `docs/proceso/evidencias/` | Estado de git, GitHub, GitLab y Trello, y capturas de pantalla, en cada hito |
+| Evidencias | `docs/proceso/evidencias/` | Estado de git, GitHub y Trello, y capturas de pantalla, en cada hito |
 | Decisiones técnicas | `docs/decisiones/ADR-NNN-*.md` | Qué se decidió, por qué y qué alternativas se descartaron |
 | Contrato de API | `docs/api/openapi.yaml` | Cada endpoint, visible en Swagger UI |
 | Trabajo diario | Issues y PRs en GitHub | Tareas, revisiones y correcciones de cada HU |
@@ -114,7 +114,7 @@ Es el stack que comprometió el documento (sección 14 e Cap. IV), más tres her
 | Pruebas end-to-end | **Playwright** (`pruebas/e2e`) |
 | Calidad | ESLint, Prettier, `tsc --noEmit` |
 | Despliegue | Docker + Docker Compose + nginx |
-| CI | GitHub Actions desde el Sprint 0: lint, typecheck, Jest, Bruno y Playwright en cada PR (solo en GitHub; GitLab es espejo sin pipeline) |
+| CI | GitHub Actions desde el Sprint 0: lint, typecheck, Jest, Bruno y Playwright en cada PR |
 | CD | Despliegue automático, en una fase posterior (ver sección 6) |
 
 **Swagger y Bruno no chocan, se complementan:**
@@ -241,8 +241,8 @@ Etiquetas de GitHub (issues y PRs): `epica:N`, `sprint:N`, `rol:<rol>`, `priorid
 2. Escribir `CLAUDE.md` (arquitectura, convenciones, DoD, reglas de negocio de la Tabla 1). ✔
 3. Escribir los 6 skills de rol en `.claude/skills/`. ✔
 4. ✔ Crear plantillas de issue (historia de usuario, defecto) y de PR.
-5. ✔ Crear el repo `proyecto-balneario` **público** en GitHub (principal: issues, PRs, etiquetas)
-   y en GitLab (espejo del código: cada push se envía a ambos remotos).
+5. ✔ Crear el repo `proyecto-balneario` **público** en GitHub (issues, PRs, etiquetas). El espejo en GitLab
+   se dejó de usar el 2026-12-28: el repositorio es solo GitHub.
 6. ✔ Cargar las 32 HU del Product Backlog como issues (28 del documento + 4 agregadas por el Product Owner).
 7. ✔ Redactar `docs/proceso/equipo.md` (roles, flujo, DoD) como evidencia para la tesis.
 8. ✔ Extraer la especificación del Proyecto de Grado a `docs/especificacion/` (requerimientos, HU, casos de uso,
@@ -306,7 +306,7 @@ al documento. Correspondencia con las secciones que ya existen:
 | 5.1 Plan de desarrollo ágil | Nueva subsección: organización del equipo de Developers por especialidad, flujo de una HU y DoD |
 | 5.1.3 Sprint backlogs | Tareas reales por HU, tomadas de los issues |
 | 5.2.1 / 5.2.2 Backend y Frontend | Estructura modular (coincide con la Figura 23), contrato OpenAPI |
-| 5.2.3 Control de versiones (Git) | Ramas, Pull Requests, revisión, integración continua en cada PR; repos en GitHub y GitLab |
+| 5.2.3 Control de versiones (Git) | Ramas, Pull Requests, revisión, integración continua en cada PR; repositorio en GitHub |
 | Anexos | `CLAUDE.md`, skills de rol y extractos de la bitácora |
 | 5.3.1 Pruebas unitarias | Jest sobre las reglas de negocio |
 | 5.3.2 Pruebas de integración | Bruno sobre la API |
@@ -326,7 +326,8 @@ consumados, sin lenguaje de "pendiente".
 | 2026-12-28 | Redesarrollo desde cero en un repo nuevo; el código antiguo queda en `sistema-anterior/` como referencia |
 | 2026-12-28 | Equipo de 6 roles como skills; máximo 3 agentes activos a la vez |
 | 2026-12-28 | OpenAPI/Swagger como contrato y Bruno + Playwright como pruebas |
-| 2026-12-28 | Repo público en GitHub (principal) y GitLab (espejo) |
+| 2026-12-28 | Repo público en GitHub (principal) y GitLab (espejo) — reemplazada el mismo día: solo GitHub |
+| 2026-12-28 | Solo GitHub: mantener el espejo en GitLab complicaba los push sin aportar nada |
 | 2026-12-28 | CI con GitHub Actions desde el Sprint 0 (verifica cada PR de forma independiente al agente); CD en una fase posterior |
 | 2026-12-28 | Todo el proceso se documenta en `.md` dentro del repo |
 | 2026-12-28 | Tablero Scrum en Trello (conector de claude.ai) en lugar de GitHub Projects; GitHub sigue siendo la fuente de issues y PRs |
