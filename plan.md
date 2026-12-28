@@ -253,6 +253,8 @@ Etiquetas de GitHub (issues y PRs): `epica:N`, `sprint:N`, `rol:<rol>`, `priorid
     que los agentes muevan las tarjetas.
 11. ✔ Proteger `main` en GitHub: todo cambio entra por PR y no se permite `--force`.
 12. ✔ Guardar las evidencias del cierre de la preparación en `docs/proceso/evidencias/`.
+13. ✔ Configurar Orca (Claude Code como agente por defecto, permisos en **Manual**) y comprobar que una
+    sesión de agente lee el tablero de Trello con el conector.
 
 ### Sprint 0 — Base técnica
 

@@ -196,3 +196,15 @@ solo se descarga con la sesión del Product Owner, así que Claude le avisa en c
 Product Owner, sin los datos personales de los miembros ni las direcciones de correo de las tarjetas (con ellas
 cualquiera podría crear tarjetas en el tablero). La descarga sin limpiar no se versiona. El README de evidencias
 y el skill del documentador explican cuándo exportar y cómo limpiar el archivo.
+
+## 2026-12-28 — Fase de preparación: Orca configurado
+
+**Participantes:** Product Owner, Claude.
+
+**Resultado.** Se agregó `proyecto-balneario` como proyecto en Orca, con Claude Code como agente por defecto y
+los permisos de los agentes en **Manual**. En un espacio de prueba, creado desde `main`, un agente buscó la
+tarjeta HU-01 con el conector de Trello y respondió que está en *Backlog*, sin moverla: las sesiones de agente
+tienen acceso al tablero. El espacio de prueba se borró después.
+
+**Siguiente.** Sprint 0: el Arquitecto prepara el contrato y la base técnica (`/arquitecto sprint-0`, rama
+`contrato/sprint-0`).
