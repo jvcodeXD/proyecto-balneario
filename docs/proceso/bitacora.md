@@ -208,3 +208,18 @@ tienen acceso al tablero. El espacio de prueba se borró después.
 
 **Siguiente.** Sprint 0: el Arquitecto prepara el contrato y la base técnica (`/arquitecto sprint-0`, rama
 `contrato/sprint-0`).
+
+## 2026-12-28 — Fase de preparación: contrato a mano y un PR por hito
+
+**Participantes:** Product Owner, Claude.
+
+**Decisiones.**
+- El contrato `docs/api/openapi.yaml` lo escribe el Arquitecto a mano, antes del código, en lugar de generarlo
+  desde el backend. El frontend (con el servidor simulado) y las pruebas de API pueden empezar sin esperar al
+  backend.
+- Lo que deciden el Product Owner y Claude fuera del trabajo de los agentes (plan, bitácora, evidencias) se
+  acumula en una rama por hito y entra a `main` en un solo PR al cerrarlo. Durante la preparación se había abierto
+  un PR por decisión (#33 a #36), y el historial de `main` se llenaba de cambios de planificación.
+
+**Resultado.** `plan.md`: las dos decisiones en la tabla de decisiones tomadas; el contrato deja de ser una
+decisión abierta. Esta rama (`docs/preparacion`) es la primera que sigue la nueva forma.
