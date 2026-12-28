@@ -1,0 +1,862 @@
+{
+  "tablero": {
+    "nombre": "proyecto-balneario",
+    "url": "https://trello.com/b/378w97pk/proyecto-balneario",
+    "id": "ari:cloud:trello::board/workspace/6599bbfb2ddc4dfc5116d1ec/6b326cc8316ddd891b047120"
+  },
+  "exportado": "2026-12-28T17:49:56Z",
+  "fuente": "Conector de Trello de claude.ai (trelloReadCard list_by_board y trelloReadBoard list_activity). Sin datos personales de los miembros.",
+  "listas": [
+    {
+      "id": "ari:cloud:trello::list/workspace/6599bbfb2ddc4dfc5116d1ec/6b326d00aee5a059b91fe9a1",
+      "nombre": "Backlog",
+      "tarjetas": 32
+    },
+    {
+      "id": "ari:cloud:trello::list/workspace/6599bbfb2ddc4dfc5116d1ec/6b326d018058c96469c998dd",
+      "nombre": "Sprint actual",
+      "tarjetas": 0
+    },
+    {
+      "id": "ari:cloud:trello::list/workspace/6599bbfb2ddc4dfc5116d1ec/6b326d01d571a99718bbfaaa",
+      "nombre": "En curso",
+      "tarjetas": 0
+    },
+    {
+      "id": "ari:cloud:trello::list/workspace/6599bbfb2ddc4dfc5116d1ec/6b326d029b91990405069556",
+      "nombre": "En revisión",
+      "tarjetas": 0
+    },
+    {
+      "id": "ari:cloud:trello::list/workspace/6599bbfb2ddc4dfc5116d1ec/6b326d03c002ec0d26dd3f55",
+      "nombre": "Terminado",
+      "tarjetas": 0
+    }
+  ],
+  "etiquetas": [
+    {
+      "id": "ari:cloud:trello::label/workspace/6599bbfb2ddc4dfc5116d1ec/6b326cc8316ddd891b047193",
+      "nombre": "epica:1",
+      "color": "purple",
+      "usos": 4
+    },
+    {
+      "id": "ari:cloud:trello::label/workspace/6599bbfb2ddc4dfc5116d1ec/6b326cc8316ddd891b047194",
+      "nombre": "epica:2",
+      "color": "blue",
+      "usos": 2
+    },
+    {
+      "id": "ari:cloud:trello::label/workspace/6599bbfb2ddc4dfc5116d1ec/6b326cc8316ddd891b047191",
+      "nombre": "epica:3",
+      "color": "orange",
+      "usos": 5
+    },
+    {
+      "id": "ari:cloud:trello::label/workspace/6599bbfb2ddc4dfc5116d1ec/6b326d1f4dc42c4fc012320b",
+      "nombre": "epica:4",
+      "color": "pink",
+      "usos": 7
+    },
+    {
+      "id": "ari:cloud:trello::label/workspace/6599bbfb2ddc4dfc5116d1ec/6b326d20ceda9408922a7ad7",
+      "nombre": "epica:5",
+      "color": "purple_dark",
+      "usos": 6
+    },
+    {
+      "id": "ari:cloud:trello::label/workspace/6599bbfb2ddc4dfc5116d1ec/6b326d20a5db0ed33d6c3df7",
+      "nombre": "epica:6",
+      "color": "blue_dark",
+      "usos": 8
+    },
+    {
+      "id": "ari:cloud:trello::label/workspace/6599bbfb2ddc4dfc5116d1ec/6b326cc8316ddd891b047192",
+      "nombre": "prioridad:alta",
+      "color": "red",
+      "usos": 15
+    },
+    {
+      "id": "ari:cloud:trello::label/workspace/6599bbfb2ddc4dfc5116d1ec/6b326cc8316ddd891b04718f",
+      "nombre": "prioridad:baja",
+      "color": "green_light",
+      "usos": 1
+    },
+    {
+      "id": "ari:cloud:trello::label/workspace/6599bbfb2ddc4dfc5116d1ec/6b326cc8316ddd891b047190",
+      "nombre": "prioridad:media",
+      "color": "yellow",
+      "usos": 16
+    },
+    {
+      "id": "ari:cloud:trello::label/workspace/6599bbfb2ddc4dfc5116d1ec/6b326d2125478948902e0efa",
+      "nombre": "sprint:0",
+      "color": "black_light",
+      "usos": 0
+    },
+    {
+      "id": "ari:cloud:trello::label/workspace/6599bbfb2ddc4dfc5116d1ec/6b326d22b02e36441a30d0ee",
+      "nombre": "sprint:1",
+      "color": "sky",
+      "usos": 6
+    },
+    {
+      "id": "ari:cloud:trello::label/workspace/6599bbfb2ddc4dfc5116d1ec/6b326d2268fff332f05b7bcf",
+      "nombre": "sprint:2",
+      "color": "sky_dark",
+      "usos": 11
+    },
+    {
+      "id": "ari:cloud:trello::label/workspace/6599bbfb2ddc4dfc5116d1ec/6b326d236fece8b1176ea2c6",
+      "nombre": "sprint:3",
+      "color": "lime",
+      "usos": 7
+    },
+    {
+      "id": "ari:cloud:trello::label/workspace/6599bbfb2ddc4dfc5116d1ec/6b326d245fac9ccefcd6608b",
+      "nombre": "sprint:4",
+      "color": "lime_dark",
+      "usos": 8
+    }
+  ],
+  "tarjetas": [
+    {
+      "id": "ari:cloud:trello::card/workspace/6599bbfb2ddc4dfc5116d1ec/6b326d91ef057ebec35764da",
+      "nombre": "HU-01: Registrar y editar los ambientes del balneario (tipo, nombre y precio asociado)",
+      "descripcion": "**Historia:** Como Administrador, quiero registrar y editar los ambientes del balneario (tipo, nombre y precio asociado), para mantener actualizada la oferta de espacios disponibles.\n\n**Puntos:** 3 · **Prioridad:** Alta · **Sprint:** 1 · **Épica:** 1 — Gestión de Ambientes y Precios · **CU:** CU-ADM-01\n\n**Issue:** https://github.com/jvcodeXD/proyecto-balneario/issues/1\n\nCriterios de aceptación, contrato y avance: en el issue.",
+      "url": "https://trello.com/c/1aps5CMt/1-hu-01-registrar-y-editar-los-ambientes-del-balneario-tipo-nombre-y-precio-asociado",
+      "lista": "Backlog",
+      "etiquetas": [
+        "prioridad:alta",
+        "sprint:1",
+        "epica:1"
+      ],
+      "creada": "2026-12-28T14:09:21Z",
+      "ultimaActividad": "2026-12-28T14:13:42.658Z",
+      "archivada": false,
+      "miembros": 0,
+      "comentarios": [],
+      "checklists": []
+    },
+    {
+      "id": "ari:cloud:trello::card/workspace/6599bbfb2ddc4dfc5116d1ec/6b326d92d3d4c29a3fe6c890",
+      "nombre": "HU-02: Definir y actualizar las tarifas de cada tipo de ambiente",
+      "descripcion": "**Historia:** Como Administrador, quiero definir y actualizar las tarifas de cada tipo de ambiente, para reflejar los precios vigentes.\n\n**Puntos:** 2 · **Prioridad:** Alta · **Sprint:** 1 · **Épica:** 1 — Gestión de Ambientes y Precios · **CU:** CU-ADM-02\n\n**Issue:** https://github.com/jvcodeXD/proyecto-balneario/issues/2\n\nCriterios de aceptación, contrato y avance: en el issue.",
+      "url": "https://trello.com/c/13Pj4dAP/2-hu-02-definir-y-actualizar-las-tarifas-de-cada-tipo-de-ambiente",
+      "lista": "Backlog",
+      "etiquetas": [
+        "prioridad:alta",
+        "sprint:1",
+        "epica:1"
+      ],
+      "creada": "2026-12-28T14:09:22Z",
+      "ultimaActividad": "2026-12-28T14:13:43.485Z",
+      "archivada": false,
+      "miembros": 0,
+      "comentarios": [],
+      "checklists": []
+    },
+    {
+      "id": "ari:cloud:trello::card/workspace/6599bbfb2ddc4dfc5116d1ec/6b326d93189b12ebdc14e1ce",
+      "nombre": "HU-29: Definir el horario de atención y la duración máxima de una asignación",
+      "descripcion": "**Historia:** Como Administrador, quiero definir el horario de atención y la duración máxima de una asignación, para que no se vendan ni reserven horarios fuera de lo permitido.\n\n**Puntos:** 2 · **Prioridad:** Alta · **Sprint:** 1 · **Épica:** 1 — Gestión de Ambientes y Precios · **CU:** CU-ADM-08\n\n**Issue:** https://github.com/jvcodeXD/proyecto-balneario/issues/29\n\nCriterios de aceptación, contrato y avance: en el issue.",
+      "url": "https://trello.com/c/geAiWNHM/3-hu-29-definir-el-horario-de-atenci%C3%B3n-y-la-duraci%C3%B3n-m%C3%A1xima-de-una-asignaci%C3%B3n",
+      "lista": "Backlog",
+      "etiquetas": [
+        "prioridad:alta",
+        "sprint:1",
+        "epica:1"
+      ],
+      "creada": "2026-12-28T14:09:23Z",
+      "ultimaActividad": "2026-12-28T14:13:44.439Z",
+      "archivada": false,
+      "miembros": 0,
+      "comentarios": [],
+      "checklists": []
+    },
+    {
+      "id": "ari:cloud:trello::card/workspace/6599bbfb2ddc4dfc5116d1ec/6b326d945b68920d32817604",
+      "nombre": "HU-03: Crear eventos especiales asociados a uno o más ambientes",
+      "descripcion": "**Historia:** Como Administrador, quiero crear eventos especiales asociados a uno o más ambientes, para gestionar feriados, cierres o mantenimientos.\n\n**Puntos:** 3 · **Prioridad:** Media · **Sprint:** 1 · **Épica:** 1 — Gestión de Ambientes y Precios · **CU:** CU-ADM-03\n\n**Issue:** https://github.com/jvcodeXD/proyecto-balneario/issues/3\n\nCriterios de aceptación, contrato y avance: en el issue.",
+      "url": "https://trello.com/c/vzdZBk7f/4-hu-03-crear-eventos-especiales-asociados-a-uno-o-m%C3%A1s-ambientes",
+      "lista": "Backlog",
+      "etiquetas": [
+        "prioridad:media",
+        "sprint:1",
+        "epica:1"
+      ],
+      "creada": "2026-12-28T14:09:24Z",
+      "ultimaActividad": "2026-12-28T14:13:45.323Z",
+      "archivada": false,
+      "miembros": 0,
+      "comentarios": [],
+      "checklists": []
+    },
+    {
+      "id": "ari:cloud:trello::card/workspace/6599bbfb2ddc4dfc5116d1ec/6b326d95d4ab2a4a7c8ce15b",
+      "nombre": "HU-04: Crear y administrar las cuentas de Operador y de Tocador",
+      "descripcion": "**Historia:** Como Administrador, quiero crear y administrar las cuentas de Operador y de Tocador, para controlar quién opera el sistema.\n\n**Puntos:** 3 · **Prioridad:** Alta · **Sprint:** 1 · **Épica:** 2 — Gestión de Cuentas de Usuario · **CU:** CU-ADM-04\n\n**Issue:** https://github.com/jvcodeXD/proyecto-balneario/issues/4\n\nCriterios de aceptación, contrato y avance: en el issue.",
+      "url": "https://trello.com/c/ik3CH90i/5-hu-04-crear-y-administrar-las-cuentas-de-operador-y-de-tocador",
+      "lista": "Backlog",
+      "etiquetas": [
+        "prioridad:alta",
+        "sprint:1",
+        "epica:2"
+      ],
+      "creada": "2026-12-28T14:09:25Z",
+      "ultimaActividad": "2026-12-28T14:13:46.168Z",
+      "archivada": false,
+      "miembros": 0,
+      "comentarios": [],
+      "checklists": []
+    },
+    {
+      "id": "ari:cloud:trello::card/workspace/6599bbfb2ddc4dfc5116d1ec/6b326d96583c05632ec83d77",
+      "nombre": "HU-05: Crear las cuentas de los clientes autorizados para el módulo de reservas",
+      "descripcion": "**Historia:** Como Administrador, quiero crear las cuentas de los clientes autorizados para el módulo de reservas, para asegurar que solo personas habilitadas accedan a esa funcionalidad.\n\n**Puntos:** 3 · **Prioridad:** Media · **Sprint:** 1 · **Épica:** 2 — Gestión de Cuentas de Usuario · **CU:** CU-ADM-05\n\n**Issue:** https://github.com/jvcodeXD/proyecto-balneario/issues/5\n\nCriterios de aceptación, contrato y avance: en el issue.",
+      "url": "https://trello.com/c/iRMkX6ac/6-hu-05-crear-las-cuentas-de-los-clientes-autorizados-para-el-m%C3%B3dulo-de-reservas",
+      "lista": "Backlog",
+      "etiquetas": [
+        "prioridad:media",
+        "sprint:1",
+        "epica:2"
+      ],
+      "creada": "2026-12-28T14:09:26Z",
+      "ultimaActividad": "2026-12-28T14:13:46.911Z",
+      "archivada": false,
+      "miembros": 0,
+      "comentarios": [],
+      "checklists": []
+    },
+    {
+      "id": "ari:cloud:trello::card/workspace/6599bbfb2ddc4dfc5116d1ec/6b326d965b77205029689782",
+      "nombre": "HU-06: Consultar la disponibilidad de un ambiente antes de venderlo",
+      "descripcion": "**Historia:** Como Operador, quiero consultar la disponibilidad de un ambiente antes de venderlo, para no asignar un espacio ya ocupado.\n\n**Puntos:** 2 · **Prioridad:** Alta · **Sprint:** 2 · **Épica:** 3 — Venta y Asignación de Ambientes · **CU:** CU-OPE-01\n\n**Issue:** https://github.com/jvcodeXD/proyecto-balneario/issues/6\n\nCriterios de aceptación, contrato y avance: en el issue.",
+      "url": "https://trello.com/c/6c6YBtMv/7-hu-06-consultar-la-disponibilidad-de-un-ambiente-antes-de-venderlo",
+      "lista": "Backlog",
+      "etiquetas": [
+        "prioridad:alta",
+        "sprint:2",
+        "epica:3"
+      ],
+      "creada": "2026-12-28T14:09:26Z",
+      "ultimaActividad": "2026-12-28T14:13:47.784Z",
+      "archivada": false,
+      "miembros": 0,
+      "comentarios": [],
+      "checklists": []
+    },
+    {
+      "id": "ari:cloud:trello::card/workspace/6599bbfb2ddc4dfc5116d1ec/6b326d97303662a42085e949",
+      "nombre": "HU-07: Registrar la venta del Sauna Mixto según la cantidad de niños y adultos",
+      "descripcion": "**Historia:** Como Operador, quiero registrar la venta del Sauna Mixto según la cantidad de niños y adultos, para cobrar el monto correspondiente.\n\n**Puntos:** 3 · **Prioridad:** Alta · **Sprint:** 2 · **Épica:** 3 — Venta y Asignación de Ambientes · **CU:** CU-OPE-02\n\n**Issue:** https://github.com/jvcodeXD/proyecto-balneario/issues/7\n\nCriterios de aceptación, contrato y avance: en el issue.",
+      "url": "https://trello.com/c/GuCN5aKj/8-hu-07-registrar-la-venta-del-sauna-mixto-seg%C3%BAn-la-cantidad-de-ni%C3%B1os-y-adultos",
+      "lista": "Backlog",
+      "etiquetas": [
+        "prioridad:alta",
+        "sprint:2",
+        "epica:3"
+      ],
+      "creada": "2026-12-28T14:09:27Z",
+      "ultimaActividad": "2026-12-28T14:13:48.631Z",
+      "archivada": false,
+      "miembros": 0,
+      "comentarios": [],
+      "checklists": []
+    },
+    {
+      "id": "ari:cloud:trello::card/workspace/6599bbfb2ddc4dfc5116d1ec/6b326d980c6d07db7f63a456",
+      "nombre": "HU-08: Registrar la venta de un ambiente reservable validando el horario solicitado",
+      "descripcion": "**Historia:** Como Operador, quiero registrar la venta de un ambiente reservable validando el horario solicitado, para evitar solapamientos con otras asignaciones.\n\n**Puntos:** 5 · **Prioridad:** Alta · **Sprint:** 2 · **Épica:** 3 — Venta y Asignación de Ambientes · **CU:** CU-OPE-03\n\n**Issue:** https://github.com/jvcodeXD/proyecto-balneario/issues/8\n\nCriterios de aceptación, contrato y avance: en el issue.",
+      "url": "https://trello.com/c/4n0CQUOY/9-hu-08-registrar-la-venta-de-un-ambiente-reservable-validando-el-horario-solicitado",
+      "lista": "Backlog",
+      "etiquetas": [
+        "prioridad:alta",
+        "sprint:2",
+        "epica:3"
+      ],
+      "creada": "2026-12-28T14:09:28Z",
+      "ultimaActividad": "2026-12-28T14:13:49.380Z",
+      "archivada": false,
+      "miembros": 0,
+      "comentarios": [],
+      "checklists": []
+    },
+    {
+      "id": "ari:cloud:trello::card/workspace/6599bbfb2ddc4dfc5116d1ec/6b326d991007b86ad537df01",
+      "nombre": "HU-09: Registrar los datos del cliente asociados a la venta",
+      "descripcion": "**Historia:** Como Operador, quiero registrar los datos del cliente asociados a la venta, para mantener trazabilidad de la operación.\n\n**Puntos:** 2 · **Prioridad:** Media · **Sprint:** 2 · **Épica:** 3 — Venta y Asignación de Ambientes · **CU:** CU-OPE-03\n\n**Issue:** https://github.com/jvcodeXD/proyecto-balneario/issues/9\n\nCriterios de aceptación, contrato y avance: en el issue.",
+      "url": "https://trello.com/c/Wwr8OhZ2/10-hu-09-registrar-los-datos-del-cliente-asociados-a-la-venta",
+      "lista": "Backlog",
+      "etiquetas": [
+        "prioridad:media",
+        "sprint:2",
+        "epica:3"
+      ],
+      "creada": "2026-12-28T14:09:29Z",
+      "ultimaActividad": "2026-12-28T14:13:50.157Z",
+      "archivada": false,
+      "miembros": 0,
+      "comentarios": [],
+      "checklists": []
+    },
+    {
+      "id": "ari:cloud:trello::card/workspace/6599bbfb2ddc4dfc5116d1ec/6b326d9a869975dc2bbf8659",
+      "nombre": "HU-10: Imprimir el recibo de cada venta",
+      "descripcion": "**Historia:** Como Operador, quiero imprimir el recibo de cada venta, para entregar un comprobante al cliente.\n\n**Puntos:** 2 · **Prioridad:** Alta · **Sprint:** 2 · **Épica:** 3 — Venta y Asignación de Ambientes · **CU:** CU-OPE-04\n\n**Issue:** https://github.com/jvcodeXD/proyecto-balneario/issues/10\n\nCriterios de aceptación, contrato y avance: en el issue.",
+      "url": "https://trello.com/c/RRpyxhtD/11-hu-10-imprimir-el-recibo-de-cada-venta",
+      "lista": "Backlog",
+      "etiquetas": [
+        "prioridad:alta",
+        "sprint:2",
+        "epica:3"
+      ],
+      "creada": "2026-12-28T14:09:30Z",
+      "ultimaActividad": "2026-12-28T14:13:51.084Z",
+      "archivada": false,
+      "miembros": 0,
+      "comentarios": [],
+      "checklists": []
+    },
+    {
+      "id": "ari:cloud:trello::card/workspace/6599bbfb2ddc4dfc5116d1ec/6b326d9b1b1e650e96e1e427",
+      "nombre": "HU-18: Ver los ambientes en uso ordenados por tiempo restante",
+      "descripcion": "**Historia:** Como Tocador, quiero ver los ambientes en uso ordenados por tiempo restante, para saber a cuál dirigirme primero.\n\n**Puntos:** 3 · **Prioridad:** Alta · **Sprint:** 2 · **Épica:** 5 — Supervisión de Tiempos de Uso en los Ambientes · **CU:** CU-TOC-01\n\n**Issue:** https://github.com/jvcodeXD/proyecto-balneario/issues/18\n\nCriterios de aceptación, contrato y avance: en el issue.",
+      "url": "https://trello.com/c/taV1gufI/12-hu-18-ver-los-ambientes-en-uso-ordenados-por-tiempo-restante",
+      "lista": "Backlog",
+      "etiquetas": [
+        "prioridad:alta",
+        "sprint:2",
+        "epica:5"
+      ],
+      "creada": "2026-12-28T14:09:31Z",
+      "ultimaActividad": "2026-12-28T14:14:17.206Z",
+      "archivada": false,
+      "miembros": 0,
+      "comentarios": [],
+      "checklists": []
+    },
+    {
+      "id": "ari:cloud:trello::card/workspace/6599bbfb2ddc4dfc5116d1ec/6b326d9cc879baf618e8304c",
+      "nombre": "HU-19: Identificar por color el nivel de urgencia de cada ambiente",
+      "descripcion": "**Historia:** Como Tocador, quiero identificar por color el nivel de urgencia de cada ambiente, para priorizar mi recorrido.\n\n**Puntos:** 2 · **Prioridad:** Alta · **Sprint:** 2 · **Épica:** 5 — Supervisión de Tiempos de Uso en los Ambientes · **CU:** CU-TOC-01\n\n**Issue:** https://github.com/jvcodeXD/proyecto-balneario/issues/19\n\nCriterios de aceptación, contrato y avance: en el issue.",
+      "url": "https://trello.com/c/cF7GBq7f/13-hu-19-identificar-por-color-el-nivel-de-urgencia-de-cada-ambiente",
+      "lista": "Backlog",
+      "etiquetas": [
+        "prioridad:alta",
+        "sprint:2",
+        "epica:5"
+      ],
+      "creada": "2026-12-28T14:09:32Z",
+      "ultimaActividad": "2026-12-28T14:13:53.116Z",
+      "archivada": false,
+      "miembros": 0,
+      "comentarios": [],
+      "checklists": []
+    },
+    {
+      "id": "ari:cloud:trello::card/workspace/6599bbfb2ddc4dfc5116d1ec/6b326d9dd5642a435b2f4a64",
+      "nombre": "HU-20: Filtrar los ambientes por tipo",
+      "descripcion": "**Historia:** Como Tocador, quiero filtrar los ambientes por tipo, para concentrarme en un área específica cuando sea necesario.\n\n**Puntos:** 2 · **Prioridad:** Media · **Sprint:** 2 · **Épica:** 5 — Supervisión de Tiempos de Uso en los Ambientes · **CU:** CU-TOC-01\n\n**Issue:** https://github.com/jvcodeXD/proyecto-balneario/issues/20\n\nCriterios de aceptación, contrato y avance: en el issue.",
+      "url": "https://trello.com/c/th7xBpB7/14-hu-20-filtrar-los-ambientes-por-tipo",
+      "lista": "Backlog",
+      "etiquetas": [
+        "prioridad:media",
+        "sprint:2",
+        "epica:5"
+      ],
+      "creada": "2026-12-28T14:09:33Z",
+      "ultimaActividad": "2026-12-28T14:13:54.049Z",
+      "archivada": false,
+      "miembros": 0,
+      "comentarios": [],
+      "checklists": []
+    },
+    {
+      "id": "ari:cloud:trello::card/workspace/6599bbfb2ddc4dfc5116d1ec/6b326d9ed756bc8a6fa60210",
+      "nombre": "HU-21: Marcar el ingreso de un cliente a su ambiente",
+      "descripcion": "**Historia:** Como Tocador, quiero marcar el ingreso de un cliente a su ambiente, para registrar el inicio real del turno.\n\n**Puntos:** 2 · **Prioridad:** Alta · **Sprint:** 2 · **Épica:** 5 — Supervisión de Tiempos de Uso en los Ambientes · **CU:** CU-TOC-02\n\n**Issue:** https://github.com/jvcodeXD/proyecto-balneario/issues/21\n\nCriterios de aceptación, contrato y avance: en el issue.",
+      "url": "https://trello.com/c/13x8di9G/15-hu-21-marcar-el-ingreso-de-un-cliente-a-su-ambiente",
+      "lista": "Backlog",
+      "etiquetas": [
+        "prioridad:alta",
+        "sprint:2",
+        "epica:5"
+      ],
+      "creada": "2026-12-28T14:09:34Z",
+      "ultimaActividad": "2026-12-28T14:13:54.961Z",
+      "archivada": false,
+      "miembros": 0,
+      "comentarios": [],
+      "checklists": []
+    },
+    {
+      "id": "ari:cloud:trello::card/workspace/6599bbfb2ddc4dfc5116d1ec/6b326d9e70df1f1f41399272",
+      "nombre": "HU-22: Marcar la finalización de un turno",
+      "descripcion": "**Historia:** Como Tocador, quiero marcar la finalización de un turno, para liberar el ambiente de inmediato.\n\n**Puntos:** 2 · **Prioridad:** Alta · **Sprint:** 2 · **Épica:** 5 — Supervisión de Tiempos de Uso en los Ambientes · **CU:** CU-TOC-03\n\n**Issue:** https://github.com/jvcodeXD/proyecto-balneario/issues/22\n\nCriterios de aceptación, contrato y avance: en el issue.",
+      "url": "https://trello.com/c/kgolpfPF/16-hu-22-marcar-la-finalizaci%C3%B3n-de-un-turno",
+      "lista": "Backlog",
+      "etiquetas": [
+        "prioridad:alta",
+        "sprint:2",
+        "epica:5"
+      ],
+      "creada": "2026-12-28T14:09:34Z",
+      "ultimaActividad": "2026-12-28T14:13:55.905Z",
+      "archivada": false,
+      "miembros": 0,
+      "comentarios": [],
+      "checklists": []
+    },
+    {
+      "id": "ari:cloud:trello::card/workspace/6599bbfb2ddc4dfc5116d1ec/6b326da06b757af2d66dda38",
+      "nombre": "HU-23: Que la información se actualice automáticamente",
+      "descripcion": "**Historia:** Como Tocador, quiero que la información se actualice automáticamente, para no depender de refrescar la página de forma manual.\n\n**Puntos:** 3 · **Prioridad:** Media · **Sprint:** 2 · **Épica:** 5 — Supervisión de Tiempos de Uso en los Ambientes · **CU:** CU-TOC-01\n\n**Issue:** https://github.com/jvcodeXD/proyecto-balneario/issues/23\n\nCriterios de aceptación, contrato y avance: en el issue.",
+      "url": "https://trello.com/c/sDIxQqJS/17-hu-23-que-la-informaci%C3%B3n-se-actualice-autom%C3%A1ticamente",
+      "lista": "Backlog",
+      "etiquetas": [
+        "prioridad:media",
+        "sprint:2",
+        "epica:5"
+      ],
+      "creada": "2026-12-28T14:09:36Z",
+      "ultimaActividad": "2026-12-28T14:13:56.797Z",
+      "archivada": false,
+      "miembros": 0,
+      "comentarios": [],
+      "checklists": []
+    },
+    {
+      "id": "ari:cloud:trello::card/workspace/6599bbfb2ddc4dfc5116d1ec/6b326da132f557b793305bd6",
+      "nombre": "HU-11: Consultar el historial de mis propias ventas",
+      "descripcion": "**Historia:** Como Operador, quiero consultar el historial de mis propias ventas, para verificar mi actividad diaria.\n\n**Puntos:** 2 · **Prioridad:** Media · **Sprint:** 3 · **Épica:** 4 — Reportes y Análisis · **CU:** CU-OPE-05\n\n**Issue:** https://github.com/jvcodeXD/proyecto-balneario/issues/11\n\nCriterios de aceptación, contrato y avance: en el issue.",
+      "url": "https://trello.com/c/ldWzxcPc/18-hu-11-consultar-el-historial-de-mis-propias-ventas",
+      "lista": "Backlog",
+      "etiquetas": [
+        "prioridad:media",
+        "epica:4",
+        "sprint:3"
+      ],
+      "creada": "2026-12-28T14:09:37Z",
+      "ultimaActividad": "2026-12-28T14:13:57.651Z",
+      "archivada": false,
+      "miembros": 0,
+      "comentarios": [],
+      "checklists": []
+    },
+    {
+      "id": "ari:cloud:trello::card/workspace/6599bbfb2ddc4dfc5116d1ec/6b326da29e8791cc5363d560",
+      "nombre": "HU-12: Generar reportes de mis propias ventas por rango de fechas",
+      "descripcion": "**Historia:** Como Operador, quiero generar reportes de mis propias ventas por rango de fechas, para respaldar mi rendición de cuentas.\n\n**Puntos:** 3 · **Prioridad:** Media · **Sprint:** 3 · **Épica:** 4 — Reportes y Análisis · **CU:** CU-OPE-06\n\n**Issue:** https://github.com/jvcodeXD/proyecto-balneario/issues/12\n\nCriterios de aceptación, contrato y avance: en el issue.",
+      "url": "https://trello.com/c/qseSOvG2/19-hu-12-generar-reportes-de-mis-propias-ventas-por-rango-de-fechas",
+      "lista": "Backlog",
+      "etiquetas": [
+        "prioridad:media",
+        "epica:4",
+        "sprint:3"
+      ],
+      "creada": "2026-12-28T14:09:38Z",
+      "ultimaActividad": "2026-12-28T14:13:58.489Z",
+      "archivada": false,
+      "miembros": 0,
+      "comentarios": [],
+      "checklists": []
+    },
+    {
+      "id": "ari:cloud:trello::card/workspace/6599bbfb2ddc4dfc5116d1ec/6b326da36fdd0f52c01c54fe",
+      "nombre": "HU-13: Consultar el reporte de ventas diarias por Operador",
+      "descripcion": "**Historia:** Como Administrador, quiero consultar el reporte de ventas diarias por Operador, para supervisar el desempeño del personal.\n\n**Puntos:** 3 · **Prioridad:** Alta · **Sprint:** 3 · **Épica:** 4 — Reportes y Análisis · **CU:** CU-ADM-06\n\n**Issue:** https://github.com/jvcodeXD/proyecto-balneario/issues/13\n\nCriterios de aceptación, contrato y avance: en el issue.",
+      "url": "https://trello.com/c/1yT77eqg/20-hu-13-consultar-el-reporte-de-ventas-diarias-por-operador",
+      "lista": "Backlog",
+      "etiquetas": [
+        "prioridad:alta",
+        "epica:4",
+        "sprint:3"
+      ],
+      "creada": "2026-12-28T14:09:39Z",
+      "ultimaActividad": "2026-12-28T14:13:59.317Z",
+      "archivada": false,
+      "miembros": 0,
+      "comentarios": [],
+      "checklists": []
+    },
+    {
+      "id": "ari:cloud:trello::card/workspace/6599bbfb2ddc4dfc5116d1ec/6b326da3ab4de13392c184bc",
+      "nombre": "HU-14: Consultar el reporte de ingresos por tipo de ambiente",
+      "descripcion": "**Historia:** Como Administrador, quiero consultar el reporte de ingresos por tipo de ambiente, para identificar las fuentes de ingreso más relevantes.\n\n**Puntos:** 3 · **Prioridad:** Alta · **Sprint:** 3 · **Épica:** 4 — Reportes y Análisis · **CU:** CU-ADM-06\n\n**Issue:** https://github.com/jvcodeXD/proyecto-balneario/issues/14\n\nCriterios de aceptación, contrato y avance: en el issue.",
+      "url": "https://trello.com/c/U2hnszkH/21-hu-14-consultar-el-reporte-de-ingresos-por-tipo-de-ambiente",
+      "lista": "Backlog",
+      "etiquetas": [
+        "prioridad:alta",
+        "epica:4",
+        "sprint:3"
+      ],
+      "creada": "2026-12-28T14:09:39Z",
+      "ultimaActividad": "2026-12-28T14:14:00.110Z",
+      "archivada": false,
+      "miembros": 0,
+      "comentarios": [],
+      "checklists": []
+    },
+    {
+      "id": "ari:cloud:trello::card/workspace/6599bbfb2ddc4dfc5116d1ec/6b326da4e43c5a4ea77dbdcd",
+      "nombre": "HU-15: Consultar el reporte de ambientes más usados",
+      "descripcion": "**Historia:** Como Administrador, quiero consultar el reporte de ambientes más usados, para orientar decisiones de mantenimiento y gestión de espacios.\n\n**Puntos:** 2 · **Prioridad:** Media · **Sprint:** 3 · **Épica:** 4 — Reportes y Análisis · **CU:** CU-ADM-06\n\n**Issue:** https://github.com/jvcodeXD/proyecto-balneario/issues/15\n\nCriterios de aceptación, contrato y avance: en el issue.",
+      "url": "https://trello.com/c/xRvAQL6t/22-hu-15-consultar-el-reporte-de-ambientes-m%C3%A1s-usados",
+      "lista": "Backlog",
+      "etiquetas": [
+        "prioridad:media",
+        "epica:4",
+        "sprint:3"
+      ],
+      "creada": "2026-12-28T14:09:40Z",
+      "ultimaActividad": "2026-12-28T14:14:01.833Z",
+      "archivada": false,
+      "miembros": 0,
+      "comentarios": [],
+      "checklists": []
+    },
+    {
+      "id": "ari:cloud:trello::card/workspace/6599bbfb2ddc4dfc5116d1ec/6b326da57cc66d5231d8ec73",
+      "nombre": "HU-16: Consultar el reporte de ingresos por usuario",
+      "descripcion": "**Historia:** Como Administrador, quiero consultar el reporte de ingresos por usuario, para evaluar la contribución de cada Operador.\n\n**Puntos:** 2 · **Prioridad:** Media · **Sprint:** 3 · **Épica:** 4 — Reportes y Análisis · **CU:** CU-ADM-06\n\n**Issue:** https://github.com/jvcodeXD/proyecto-balneario/issues/16\n\nCriterios de aceptación, contrato y avance: en el issue.",
+      "url": "https://trello.com/c/WUVmiCW2/23-hu-16-consultar-el-reporte-de-ingresos-por-usuario",
+      "lista": "Backlog",
+      "etiquetas": [
+        "prioridad:media",
+        "epica:4",
+        "sprint:3"
+      ],
+      "creada": "2026-12-28T14:09:41Z",
+      "ultimaActividad": "2026-12-28T14:14:02.749Z",
+      "archivada": false,
+      "miembros": 0,
+      "comentarios": [],
+      "checklists": []
+    },
+    {
+      "id": "ari:cloud:trello::card/workspace/6599bbfb2ddc4dfc5116d1ec/6b326da6ae12ccbf58cbd2e7",
+      "nombre": "HU-17: Visualizar gráficos de uso y de ventas",
+      "descripcion": "**Historia:** Como Administrador, quiero visualizar gráficos de uso y de ventas, para apoyar la toma de decisiones administrativas.\n\n**Puntos:** 5 · **Prioridad:** Media · **Sprint:** 3 · **Épica:** 4 — Reportes y Análisis · **CU:** CU-ADM-07\n\n**Issue:** https://github.com/jvcodeXD/proyecto-balneario/issues/17\n\nCriterios de aceptación, contrato y avance: en el issue.",
+      "url": "https://trello.com/c/eECZWX48/24-hu-17-visualizar-gr%C3%A1ficos-de-uso-y-de-ventas",
+      "lista": "Backlog",
+      "etiquetas": [
+        "prioridad:media",
+        "epica:4",
+        "sprint:3"
+      ],
+      "creada": "2026-12-28T14:09:42Z",
+      "ultimaActividad": "2026-12-28T14:14:03.666Z",
+      "archivada": false,
+      "miembros": 0,
+      "comentarios": [],
+      "checklists": []
+    },
+    {
+      "id": "ari:cloud:trello::card/workspace/6599bbfb2ddc4dfc5116d1ec/6b326da771b1147d75f0e0d0",
+      "nombre": "HU-24: Iniciar sesión con mis credenciales",
+      "descripcion": "**Historia:** Como Cliente, quiero iniciar sesión con mis credenciales, para acceder a mis reservas.\n\n**Puntos:** 2 · **Prioridad:** Media · **Sprint:** 4 · **Épica:** 6 — Reservas en Línea · **CU:** — (RF-CLI-01)\n\n**Issue:** https://github.com/jvcodeXD/proyecto-balneario/issues/24\n\nCriterios de aceptación, contrato y avance: en el issue.",
+      "url": "https://trello.com/c/tlWvEQhp/25-hu-24-iniciar-sesi%C3%B3n-con-mis-credenciales",
+      "lista": "Backlog",
+      "etiquetas": [
+        "prioridad:media",
+        "epica:6",
+        "sprint:4"
+      ],
+      "creada": "2026-12-28T14:09:43Z",
+      "ultimaActividad": "2026-12-28T14:14:04.623Z",
+      "archivada": false,
+      "miembros": 0,
+      "comentarios": [],
+      "checklists": []
+    },
+    {
+      "id": "ari:cloud:trello::card/workspace/6599bbfb2ddc4dfc5116d1ec/6b326da8c26e60a24f64b385",
+      "nombre": "HU-25: Consultar la disponibilidad de ambientes reservables por fecha y horario",
+      "descripcion": "**Historia:** Como Cliente, quiero consultar la disponibilidad de ambientes reservables por fecha y horario, para elegir un turno conveniente.\n\n**Puntos:** 3 · **Prioridad:** Media · **Sprint:** 4 · **Épica:** 6 — Reservas en Línea · **CU:** CU-CLI-01\n\n**Issue:** https://github.com/jvcodeXD/proyecto-balneario/issues/25\n\nCriterios de aceptación, contrato y avance: en el issue.",
+      "url": "https://trello.com/c/muaTBoYk/26-hu-25-consultar-la-disponibilidad-de-ambientes-reservables-por-fecha-y-horario",
+      "lista": "Backlog",
+      "etiquetas": [
+        "prioridad:media",
+        "epica:6",
+        "sprint:4"
+      ],
+      "creada": "2026-12-28T14:09:44Z",
+      "ultimaActividad": "2026-12-28T14:14:06.100Z",
+      "archivada": false,
+      "miembros": 0,
+      "comentarios": [],
+      "checklists": []
+    },
+    {
+      "id": "ari:cloud:trello::card/workspace/6599bbfb2ddc4dfc5116d1ec/6b326daac8648645a6374a83",
+      "nombre": "HU-26: Crear una reserva sobre un ambiente disponible",
+      "descripcion": "**Historia:** Como Cliente, quiero crear una reserva sobre un ambiente disponible, para asegurar mi turno con anticipación.\n\n**Puntos:** 5 · **Prioridad:** Media · **Sprint:** 4 · **Épica:** 6 — Reservas en Línea · **CU:** CU-CLI-02\n\n**Issue:** https://github.com/jvcodeXD/proyecto-balneario/issues/26\n\nCriterios de aceptación, contrato y avance: en el issue.",
+      "url": "https://trello.com/c/tl6EMDjk/27-hu-26-crear-una-reserva-sobre-un-ambiente-disponible",
+      "lista": "Backlog",
+      "etiquetas": [
+        "prioridad:media",
+        "epica:6",
+        "sprint:4"
+      ],
+      "creada": "2026-12-28T14:09:46Z",
+      "ultimaActividad": "2026-12-28T14:14:07.102Z",
+      "archivada": false,
+      "miembros": 0,
+      "comentarios": [],
+      "checklists": []
+    },
+    {
+      "id": "ari:cloud:trello::card/workspace/6599bbfb2ddc4dfc5116d1ec/6b326dabdb1c46c30057aee0",
+      "nombre": "HU-27: Consultar el historial y estado de mis reservas",
+      "descripcion": "**Historia:** Como Cliente, quiero consultar el historial y estado de mis reservas, para hacer seguimiento de mis turnos.\n\n**Puntos:** 2 · **Prioridad:** Baja · **Sprint:** 4 · **Épica:** 6 — Reservas en Línea · **CU:** CU-CLI-03\n\n**Issue:** https://github.com/jvcodeXD/proyecto-balneario/issues/27\n\nCriterios de aceptación, contrato y avance: en el issue.",
+      "url": "https://trello.com/c/MNFK5CX9/28-hu-27-consultar-el-historial-y-estado-de-mis-reservas",
+      "lista": "Backlog",
+      "etiquetas": [
+        "epica:6",
+        "sprint:4",
+        "prioridad:baja"
+      ],
+      "creada": "2026-12-28T14:09:47Z",
+      "ultimaActividad": "2026-12-28T14:14:07.898Z",
+      "archivada": false,
+      "miembros": 0,
+      "comentarios": [],
+      "checklists": []
+    },
+    {
+      "id": "ari:cloud:trello::card/workspace/6599bbfb2ddc4dfc5116d1ec/6b326dace0bde8144f3648b5",
+      "nombre": "HU-28: Cancelar una reserva propia mientras esté pendiente",
+      "descripcion": "**Historia:** Como Cliente, quiero cancelar una reserva propia mientras esté pendiente, para liberar el turno si ya no la necesito.\n\n**Puntos:** 3 · **Prioridad:** Media · **Sprint:** 4 · **Épica:** 6 — Reservas en Línea · **CU:** CU-CLI-04\n\n**Issue:** https://github.com/jvcodeXD/proyecto-balneario/issues/28\n\nCriterios de aceptación, contrato y avance: en el issue.",
+      "url": "https://trello.com/c/0IqIZrbs/29-hu-28-cancelar-una-reserva-propia-mientras-est%C3%A9-pendiente",
+      "lista": "Backlog",
+      "etiquetas": [
+        "prioridad:media",
+        "epica:6",
+        "sprint:4"
+      ],
+      "creada": "2026-12-28T14:09:48Z",
+      "ultimaActividad": "2026-12-28T14:14:08.799Z",
+      "archivada": false,
+      "miembros": 0,
+      "comentarios": [],
+      "checklists": []
+    },
+    {
+      "id": "ari:cloud:trello::card/workspace/6599bbfb2ddc4dfc5116d1ec/6b326dadd77f3433a2b006c5",
+      "nombre": "HU-30: Registrar y cancelar reservas presenciales con adelanto",
+      "descripcion": "**Historia:** Como Operador, quiero registrar y cancelar reservas presenciales con adelanto, para atender a los clientes que reservan en boletería.\n\n**Puntos:** 3 · **Prioridad:** Media · **Sprint:** 4 · **Épica:** 6 — Reservas en Línea · **CU:** CU-OPE-07\n\n**Issue:** https://github.com/jvcodeXD/proyecto-balneario/issues/30\n\nCriterios de aceptación, contrato y avance: en el issue.",
+      "url": "https://trello.com/c/8k74X3bh/30-hu-30-registrar-y-cancelar-reservas-presenciales-con-adelanto",
+      "lista": "Backlog",
+      "etiquetas": [
+        "prioridad:media",
+        "epica:6",
+        "sprint:4"
+      ],
+      "creada": "2026-12-28T14:09:49Z",
+      "ultimaActividad": "2026-12-28T14:14:09.735Z",
+      "archivada": false,
+      "miembros": 0,
+      "comentarios": [],
+      "checklists": []
+    },
+    {
+      "id": "ari:cloud:trello::card/workspace/6599bbfb2ddc4dfc5116d1ec/6b326daed14fb997ad2d84bf",
+      "nombre": "HU-31: Confirmar la llegada del cliente de una reserva y cobrar el saldo",
+      "descripcion": "**Historia:** Como Operador, quiero confirmar la llegada del cliente de una reserva y cobrar el saldo, para habilitar su ingreso al ambiente.\n\n**Puntos:** 3 · **Prioridad:** Alta · **Sprint:** 4 · **Épica:** 6 — Reservas en Línea · **CU:** CU-OPE-08\n\n**Issue:** https://github.com/jvcodeXD/proyecto-balneario/issues/31\n\nCriterios de aceptación, contrato y avance: en el issue.",
+      "url": "https://trello.com/c/yBU58Jwn/31-hu-31-confirmar-la-llegada-del-cliente-de-una-reserva-y-cobrar-el-saldo",
+      "lista": "Backlog",
+      "etiquetas": [
+        "prioridad:alta",
+        "epica:6",
+        "sprint:4"
+      ],
+      "creada": "2026-12-28T14:09:50Z",
+      "ultimaActividad": "2026-12-28T14:14:10.669Z",
+      "archivada": false,
+      "miembros": 0,
+      "comentarios": [],
+      "checklists": []
+    },
+    {
+      "id": "ari:cloud:trello::card/workspace/6599bbfb2ddc4dfc5116d1ec/6b326dafcd6f31dc951cb318",
+      "nombre": "HU-32: Que las reservas no confirmadas a los 30 minutos se liberen solas cuando el adelanto no supera el 50 %",
+      "descripcion": "**Historia:** Como Operador, quiero que las reservas no confirmadas a los 30 minutos se liberen solas cuando el adelanto no supera el 50 %, para volver a vender ese horario.\n\n**Puntos:** 3 · **Prioridad:** Media · **Sprint:** 4 · **Épica:** 6 — Reservas en Línea · **CU:** CU-OPE-09\n\n**Issue:** https://github.com/jvcodeXD/proyecto-balneario/issues/32\n\nCriterios de aceptación, contrato y avance: en el issue.",
+      "url": "https://trello.com/c/ahX3C8na/32-hu-32-que-las-reservas-no-confirmadas-a-los-30-minutos-se-liberen-solas-cuando-el-adelanto-no-supera-el-50",
+      "lista": "Backlog",
+      "etiquetas": [
+        "prioridad:media",
+        "epica:6",
+        "sprint:4"
+      ],
+      "creada": "2026-12-28T14:09:51Z",
+      "ultimaActividad": "2026-12-28T14:14:11.629Z",
+      "archivada": false,
+      "miembros": 0,
+      "comentarios": [],
+      "checklists": []
+    }
+  ],
+  "actividad": [
+    {
+      "tipo": "createCard",
+      "fecha": "2026-12-28T14:09:21Z",
+      "tarjeta": "HU-01: Registrar y editar los ambientes del balneario (tipo, nombre y precio asociado)"
+    },
+    {
+      "tipo": "createCard",
+      "fecha": "2026-12-28T14:09:22Z",
+      "tarjeta": "HU-02: Definir y actualizar las tarifas de cada tipo de ambiente"
+    },
+    {
+      "tipo": "createCard",
+      "fecha": "2026-12-28T14:09:23Z",
+      "tarjeta": "HU-29: Definir el horario de atención y la duración máxima de una asignación"
+    },
+    {
+      "tipo": "createCard",
+      "fecha": "2026-12-28T14:09:24Z",
+      "tarjeta": "HU-03: Crear eventos especiales asociados a uno o más ambientes"
+    },
+    {
+      "tipo": "createCard",
+      "fecha": "2026-12-28T14:09:25Z",
+      "tarjeta": "HU-04: Crear y administrar las cuentas de Operador y de Tocador"
+    },
+    {
+      "tipo": "createCard",
+      "fecha": "2026-12-28T14:09:26Z",
+      "tarjeta": "HU-05: Crear las cuentas de los clientes autorizados para el módulo de reservas"
+    },
+    {
+      "tipo": "createCard",
+      "fecha": "2026-12-28T14:09:26Z",
+      "tarjeta": "HU-06: Consultar la disponibilidad de un ambiente antes de venderlo"
+    },
+    {
+      "tipo": "createCard",
+      "fecha": "2026-12-28T14:09:27Z",
+      "tarjeta": "HU-07: Registrar la venta del Sauna Mixto según la cantidad de niños y adultos"
+    },
+    {
+      "tipo": "createCard",
+      "fecha": "2026-12-28T14:09:28Z",
+      "tarjeta": "HU-08: Registrar la venta de un ambiente reservable validando el horario solicitado"
+    },
+    {
+      "tipo": "createCard",
+      "fecha": "2026-12-28T14:09:29Z",
+      "tarjeta": "HU-09: Registrar los datos del cliente asociados a la venta"
+    },
+    {
+      "tipo": "createCard",
+      "fecha": "2026-12-28T14:09:30Z",
+      "tarjeta": "HU-10: Imprimir el recibo de cada venta"
+    },
+    {
+      "tipo": "createCard",
+      "fecha": "2026-12-28T14:09:31Z",
+      "tarjeta": "HU-18: Ver los ambientes en uso ordenados por tiempo restante"
+    },
+    {
+      "tipo": "createCard",
+      "fecha": "2026-12-28T14:09:32Z",
+      "tarjeta": "HU-19: Identificar por color el nivel de urgencia de cada ambiente"
+    },
+    {
+      "tipo": "createCard",
+      "fecha": "2026-12-28T14:09:33Z",
+      "tarjeta": "HU-20: Filtrar los ambientes por tipo"
+    },
+    {
+      "tipo": "createCard",
+      "fecha": "2026-12-28T14:09:34Z",
+      "tarjeta": "HU-21: Marcar el ingreso de un cliente a su ambiente"
+    },
+    {
+      "tipo": "createCard",
+      "fecha": "2026-12-28T14:09:34Z",
+      "tarjeta": "HU-22: Marcar la finalización de un turno"
+    },
+    {
+      "tipo": "createCard",
+      "fecha": "2026-12-28T14:09:36Z",
+      "tarjeta": "HU-23: Que la información se actualice automáticamente"
+    },
+    {
+      "tipo": "createCard",
+      "fecha": "2026-12-28T14:09:37Z",
+      "tarjeta": "HU-11: Consultar el historial de mis propias ventas"
+    },
+    {
+      "tipo": "createCard",
+      "fecha": "2026-12-28T14:09:38Z",
+      "tarjeta": "HU-12: Generar reportes de mis propias ventas por rango de fechas"
+    },
+    {
+      "tipo": "createCard",
+      "fecha": "2026-12-28T14:09:39Z",
+      "tarjeta": "HU-13: Consultar el reporte de ventas diarias por Operador"
+    },
+    {
+      "tipo": "createCard",
+      "fecha": "2026-12-28T14:09:39Z",
+      "tarjeta": "HU-14: Consultar el reporte de ingresos por tipo de ambiente"
+    },
+    {
+      "tipo": "createCard",
+      "fecha": "2026-12-28T14:09:40Z",
+      "tarjeta": "HU-15: Consultar el reporte de ambientes más usados"
+    },
+    {
+      "tipo": "createCard",
+      "fecha": "2026-12-28T14:09:41Z",
+      "tarjeta": "HU-16: Consultar el reporte de ingresos por usuario"
+    },
+    {
+      "tipo": "createCard",
+      "fecha": "2026-12-28T14:09:42Z",
+      "tarjeta": "HU-17: Visualizar gráficos de uso y de ventas"
+    },
+    {
+      "tipo": "createCard",
+      "fecha": "2026-12-28T14:09:43Z",
+      "tarjeta": "HU-24: Iniciar sesión con mis credenciales"
+    },
+    {
+      "tipo": "createCard",
+      "fecha": "2026-12-28T14:09:44Z",
+      "tarjeta": "HU-25: Consultar la disponibilidad de ambientes reservables por fecha y horario"
+    },
+    {
+      "tipo": "createCard",
+      "fecha": "2026-12-28T14:09:46Z",
+      "tarjeta": "HU-26: Crear una reserva sobre un ambiente disponible"
+    },
+    {
+      "tipo": "createCard",
+      "fecha": "2026-12-28T14:09:47Z",
+      "tarjeta": "HU-27: Consultar el historial y estado de mis reservas"
+    },
+    {
+      "tipo": "createCard",
+      "fecha": "2026-12-28T14:09:48Z",
+      "tarjeta": "HU-28: Cancelar una reserva propia mientras esté pendiente"
+    },
+    {
+      "tipo": "createCard",
+      "fecha": "2026-12-28T14:09:49Z",
+      "tarjeta": "HU-30: Registrar y cancelar reservas presenciales con adelanto"
+    },
+    {
+      "tipo": "createCard",
+      "fecha": "2026-12-28T14:09:50Z",
+      "tarjeta": "HU-31: Confirmar la llegada del cliente de una reserva y cobrar el saldo"
+    },
+    {
+      "tipo": "createCard",
+      "fecha": "2026-12-28T14:09:51Z",
+      "tarjeta": "HU-32: Que las reservas no confirmadas a los 30 minutos se liberen solas cuando el adelanto no supera el 50 %"
+    }
+  ]
+}
