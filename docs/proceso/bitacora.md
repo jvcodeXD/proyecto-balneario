@@ -117,3 +117,54 @@ RN-02, 03, 06a, 12, 27, 28, 28a, 28b, 37 y 38, y tabla `configuracion`. Se abri�
 
 **Siguiente.** Primer commit; crear los repos públicos en GitHub y GitLab; etiquetas, tablero y las 32 HU
 como issues.
+
+---
+
+## 2026-12-28 — Fase de preparación: tablero en Trello
+
+**Participantes:** Product Owner, Claude.
+
+**Decisión.** El tablero Scrum principal pasa a ser **Trello**, en lugar de GitHub Projects. Los agentes
+lo usan con el conector de Trello de claude.ai, que ya está conectado a la cuenta. GitHub sigue siendo donde
+se trabaja: issues, PRs, revisiones e integración continua. El tablero solo muestra en qué etapa va cada HU.
+
+**Resultado.**
+- Tablero `proyecto-balneario` (<https://trello.com/b/378w97pk/proyecto-balneario>) con las listas Backlog,
+  Sprint actual, En curso, En revisión y Terminado.
+- Etiquetas `epica:1` a `epica:6`, `sprint:0` a `sprint:4` y `prioridad:alta|media|baja`, iguales a las de GitHub.
+- 32 tarjetas en Backlog (HU-01 a HU-32), ordenadas por sprint. Cada una tiene la historia, los puntos,
+  la prioridad, el sprint, la épica, el caso de uso y el enlace a su issue (issue `#N` = `HU-NN`).
+- Reglas para mover las tarjetas en `CLAUDE.md` (sección 2, "Tablero"). El Product Owner mueve las tarjetas
+  a Sprint actual y a Terminado. El primer rol que empieza una parte de la HU la mueve a En curso, y el que
+  abre el último PR que faltaba la mueve a En revisión. El Arquitecto, el Reviewer y el Documentador no
+  mueven tarjetas.
+- Pasos agregados en los skills de Dev Backend, Dev Frontend y Tester. El Documentador usa el historial
+  del tablero como evidencia del Daily Scrum. `plan.md` y `docs/proceso/equipo.md` actualizados.
+
+- Se borró el tablero de GitHub Projects #1 (los issues no cambian). Trello se agregó al panel de servicios
+  como acceso directo.
+
+**Siguiente.** Verificar que las sesiones de agente en Orca tengan acceso al conector de Trello.
+
+---
+
+## 2026-12-28 — Fase de preparación: protección de `main` y evidencias
+
+**Participantes:** Product Owner, Claude.
+
+**Decisiones.**
+- `main` se protege en GitHub con una regla: todo cambio entra por Pull Request y no se permite `--force`
+  ni borrar la rama. No se exigen aprobaciones: todos los agentes publican con la cuenta del Product Owner,
+  que no puede aprobar sus propios PRs; la revisión la hace el Reviewer con comentarios y el merge, el
+  Product Owner. Desde ahora, también los cambios del Product Owner entran por PR.
+- Cada hito deja evidencias en `docs/proceso/evidencias/AAAA-MM-DD-<hito>/`: el estado de git, GitHub y
+  GitLab (script `capturar.sh`), el del tablero de Trello (`trello.md`) y capturas de pantalla para el
+  documento. El Documentador las genera al cierre de cada sprint.
+- Se descartó el CLI de Trello: el conector de claude.ai cubre todo lo necesario.
+
+**Resultado.** Puntos 5 y 6 del plan confirmados (repo público en GitHub con espejo en GitLab, 32 issues).
+Regla de `main` creada. Evidencias del cierre de la preparación en
+`docs/proceso/evidencias/2026-12-28-preparacion/`.
+
+**Siguiente.** Capturas de pantalla del cierre de la preparación; configurar Orca y probar el conector de
+Trello en una sesión de agente; decidir si el contrato OpenAPI se escribe a mano; Sprint 0.

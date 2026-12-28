@@ -37,6 +37,7 @@ Tarea recibida: `$ARGUMENTS`
 ## Pasos
 
 1. Confirma que estás en la rama `hu-NN/backend` y trae los cambios del Tester (`git pull`).
+   Si la tarjeta de la HU sigue en `Sprint actual`, muévela a `En curso` (`CLAUDE.md`, sección 2, "Tablero").
 2. Corre las pruebas Bruno de la HU y comprueba que fallan (rojo). Si alguna pasa sin código nuevo, avísalo en el issue.
 3. Si la HU cambia el modelo de datos: entidad + migración (`npm run db:migration:generate`) y revisa
    el SQL generado antes de seguir.
@@ -47,6 +48,8 @@ Tarea recibida: `$ARGUMENTS`
 6. Corre `npm run verificar` hasta que todo pase.
 7. Commits pequeños con Conventional Commits (`feat(ventas): … (HU-NN)`).
 8. Abre el PR con la plantilla: `Parte de #N`, qué se hizo, cómo probarlo y qué decisiones tomaste.
+9. Si con tu PR ya tienen PR todas las partes de la HU, mueve la tarjeta a `En revisión`. Si no, déjala en
+   `En curso`. En los dos casos, comenta en la tarjeta con el enlace al PR.
 
 ## Salida
 

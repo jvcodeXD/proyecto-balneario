@@ -33,7 +33,8 @@ Tarea recibida: `$ARGUMENTS`
 
 ## Pasos
 
-1. Confirma que estás en la rama `hu-NN/frontend`.
+1. Confirma que estás en la rama `hu-NN/frontend`. Si la tarjeta de la HU sigue en `Sprint actual`,
+   muévela a `En curso` (`CLAUDE.md`, sección 2, "Tablero").
 2. Si el backend de la HU todavía no está en `main`, trabaja contra el mock del contrato (`npm run mock:api`).
    Cuando esté, prueba también contra el backend real.
 3. Tipos y servicio: define los tipos según el contrato y las llamadas en `modules/<m>/services/`.
@@ -43,6 +44,8 @@ Tarea recibida: `$ARGUMENTS`
 7. Ponles etiquetas accesibles a los controles (`label`, `aria-label`, texto visible). El Tester los usa en Playwright.
 8. Revisa la pantalla en escritorio y en ancho de tablet (RNF-07).
 9. Corre `npm run verificar`, haz commits pequeños y abre el PR con capturas de las pantallas.
+10. Si con tu PR ya tienen PR todas las partes de la HU, mueve la tarjeta a `En revisión`. Si no, déjala en
+    `En curso`. En los dos casos, comenta en la tarjeta con el enlace al PR.
 
 ## Salida
 

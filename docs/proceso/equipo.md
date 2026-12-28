@@ -48,7 +48,8 @@ Documentador   → registro al cierre del sprint
 ```
 
 Los agentes no se comunican entre sí: se coordinan a través de GitHub. El **issue** representa la tarea,
-el **Pull Request** la entrega y los **comentarios** la revisión. Cada Pull Request se verifica
+el **Pull Request** la entrega y los **comentarios** la revisión. El estado de cada historia se ve en
+un tablero de Trello, cuyas tarjetas mueve cada agente al empezar y al entregar su parte. Cada Pull Request se verifica
 automáticamente con integración continua (GitHub Actions).
 
 ## Eventos de Scrum
@@ -56,7 +57,7 @@ automáticamente con integración continua (GitHub Actions).
 | Evento | Aplicación | Registro |
 |---|---|---|
 | Sprint Planning | Selección de las historias del sprint y definición de sus contratos por el Arquitecto | `docs/proceso/sprint-N/planning.md` |
-| Daily Scrum | Revisión del tablero y del estado de cada agente; resolución de bloqueos | Tablero del proyecto en GitHub |
+| Daily Scrum | Revisión del tablero y del estado de cada agente; resolución de bloqueos | Historial de movimientos del tablero en Trello |
 | Sprint Review | Verificación del incremento sobre el sistema en ejecución y aceptación de cada historia | `docs/proceso/sprint-N/review.md` |
 | Sprint Retrospective | Las lecciones del sprint se incorporan como reglas nuevas en `CLAUDE.md` o en los skills | `docs/proceso/sprint-N/retro.md` |
 
@@ -65,7 +66,7 @@ automáticamente con integración continua (GitHub Actions).
 | Artefacto | Dónde |
 |---|---|
 | Product Backlog | `docs/especificacion/historias-de-usuario.md` e issues de GitHub |
-| Sprint Backlog | Issues del sprint y sus Pull Requests |
+| Sprint Backlog | Issues del sprint y sus Pull Requests; lista `Sprint actual` del tablero en Trello |
 | Incremento | Rama `main`, verificada por integración continua |
 
 ## Definición de Terminado
@@ -85,7 +86,8 @@ Una historia de usuario está terminada cuando:
 |---|---|
 | Agentes de desarrollo | Claude Code (modelos Opus y Sonnet según el rol) |
 | Coordinación de agentes | Orca (un *worktree* por tarea) |
-| Control de versiones y tablero | Git, GitHub (repositorio principal), GitLab (espejo) |
+| Control de versiones | Git, GitHub (repositorio principal), GitLab (espejo) |
+| Tablero Scrum | Trello (una tarjeta por historia de usuario, enlazada a su issue) |
 | Contrato y documentación de la API | OpenAPI 3, Swagger UI |
 | Pruebas | Jest (unitarias), Bruno (API), Playwright (end-to-end) |
 | Integración continua | GitHub Actions |

@@ -33,7 +33,8 @@ Tarea recibida: `$ARGUMENTS`
 
 ## Modo `api`: antes de la implementación
 
-1. Trabaja en la rama `hu-NN/backend` (créala desde `main` si no existe).
+1. Trabaja en la rama `hu-NN/backend` (créala desde `main` si no existe). Si la tarjeta de la HU sigue en
+   `Sprint actual`, muévela a `En curso` (`CLAUDE.md`, sección 2, "Tablero").
 2. En `pruebas/api/<modulo>/` crea una request Bruno por cada criterio de aceptación, con aserciones sobre:
    - el código HTTP;
    - la forma de la respuesta según el contrato;
@@ -52,6 +53,8 @@ Tarea recibida: `$ARGUMENTS`
    excepciones, iniciando sesión con el rol que corresponde.
 3. Ubica los elementos por rol, etiqueta o texto visible (`getByRole`, `getByLabel`), nunca por clases CSS.
 4. Corre `npm run test:e2e`, abre el PR y adjunta el reporte si alguna prueba falla por un defecto.
+5. Si con tu PR ya tienen PR todas las partes de la HU, mueve la tarjeta a `En revisión`, y comenta en ella
+   con el enlace al PR.
 
 ## Modo `aceptacion`: cierre de sprint
 
@@ -59,6 +62,8 @@ Tarea recibida: `$ARGUMENTS`
 2. Recorre a mano los criterios de aceptación de cada HU del sprint que no estén automatizados.
 3. Escribe `docs/proceso/sprint-N/aceptacion.md`: HU, criterios, resultado (cumple / no cumple) y evidencia.
 4. Cada fallo es un issue `tipo:defecto` con: pasos, resultado esperado (cita la especificación) y resultado obtenido.
+   Comenta en la tarjeta de la HU afectada con el enlace al defecto. No la muevas: el Product Owner decide
+   si la HU vuelve atrás.
 
 ## Has terminado cuando
 

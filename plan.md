@@ -92,9 +92,11 @@ proyecto-balneario/
 | Reglas del equipo | `CLAUDE.md` | Arquitectura, convenciones, DoD; su historial en git muestra lo que cambió en cada retrospectiva |
 | Roles | `.claude/skills/<rol>/SKILL.md` | Qué hace cada rol, qué puede tocar, cuándo termina |
 | Proceso | `docs/proceso/` | Bitácora, equipo, planning/review/retro de cada sprint |
+| Evidencias | `docs/proceso/evidencias/` | Estado de git, GitHub, GitLab y Trello, y capturas de pantalla, en cada hito |
 | Decisiones técnicas | `docs/decisiones/ADR-NNN-*.md` | Qué se decidió, por qué y qué alternativas se descartaron |
 | Contrato de API | `docs/api/openapi.yaml` | Cada endpoint, visible en Swagger UI |
 | Trabajo diario | Issues y PRs en GitHub | Tareas, revisiones y correcciones de cada HU |
+| Estado de cada HU | Tablero en Trello | En qué etapa está cada HU; su historial de movimientos sirve de evidencia del Daily Scrum |
 
 ---
 
@@ -215,10 +217,19 @@ Una HU está terminada cuando:
 - [ ] el Reviewer no tiene observaciones abiertas;
 - [ ] el Product Owner la probó y aprobó.
 
-### Tablero (GitHub Projects)
+### Tablero (Trello)
 
-Columnas: `Backlog` → `Sprint actual` → `En curso` → `En revisión` → `Terminado`.
-Etiquetas: `epica:N`, `sprint:N`, `rol:<rol>`, `prioridad:alta|media|baja`, `tipo:historia|defecto|tarea`.
+Tablero `proyecto-balneario` en Trello (<https://trello.com/b/378w97pk/proyecto-balneario>), con una tarjeta
+por HU que enlaza a su issue (issue `#N` = `HU-NN`). Los agentes lo usan con el conector de Trello de claude.ai.
+
+- Listas: `Backlog` → `Sprint actual` → `En curso` → `En revisión` → `Terminado`.
+- Etiquetas del tablero: `epica:N`, `sprint:N`, `prioridad:alta|media|baja`, iguales a las del issue.
+- Quién mueve cada tarjeta y cuándo: `CLAUDE.md`, sección 2 ("Tablero"). El Product Owner pasa las HU
+  a `Sprint actual` en la planning y a `Terminado` al aceptarlas; los agentes las pasan a `En curso` y a
+  `En revisión` desde su skill.
+
+Etiquetas de GitHub (issues y PRs): `epica:N`, `sprint:N`, `rol:<rol>`, `prioridad:alta|media|baja`,
+`tipo:historia|defecto|tarea`.
 
 ---
 
@@ -230,14 +241,18 @@ Etiquetas: `epica:N`, `sprint:N`, `rol:<rol>`, `prioridad:alta|media|baja`, `tip
 2. Escribir `CLAUDE.md` (arquitectura, convenciones, DoD, reglas de negocio de la Tabla 1). ✔
 3. Escribir los 6 skills de rol en `.claude/skills/`. ✔
 4. ✔ Crear plantillas de issue (historia de usuario, defecto) y de PR.
-5. Crear el repo `proyecto-balneario` **público** en GitHub (principal: issues, PRs, tablero, etiquetas)
+5. ✔ Crear el repo `proyecto-balneario` **público** en GitHub (principal: issues, PRs, etiquetas)
    y en GitLab (espejo del código: cada push se envía a ambos remotos).
-6. Cargar las 32 HU del Product Backlog como issues (28 del documento + 4 agregadas por el Product Owner).
+6. ✔ Cargar las 32 HU del Product Backlog como issues (28 del documento + 4 agregadas por el Product Owner).
 7. ✔ Redactar `docs/proceso/equipo.md` (roles, flujo, DoD) como evidencia para la tesis.
 8. ✔ Extraer la especificación del Proyecto de Grado a `docs/especificacion/` (requerimientos, HU, casos de uso,
    reglas de negocio, modelo de datos, diseño de interfaces), para que el repo sea autosuficiente: los worktrees
    de Orca no ven la carpeta `proyecto_grado/`, y el documento no se publica.
 9. ✔ Responder las preguntas abiertas de `docs/especificacion/preguntas-abiertas.md` antes del Sprint 1.
+10. ✔ Crear el tablero en Trello con las 32 HU en `Backlog`, y ajustar `CLAUDE.md` y los skills para
+    que los agentes muevan las tarjetas.
+11. ✔ Proteger `main` en GitHub: todo cambio entra por PR y no se permite `--force`.
+12. ✔ Guardar las evidencias del cierre de la preparación en `docs/proceso/evidencias/`.
 
 ### Sprint 0 — Base técnica
 
@@ -274,7 +289,7 @@ con Docker desde `main`. Se planifica en su momento con su propio ADR.
 | Evento | Cómo se hace | Evidencia |
 |---|---|---|
 | Sprint Planning | PO + Claude eligen las HU, el Arquitecto escribe los contratos | `docs/proceso/sprint-N/planning.md` |
-| Daily Scrum | PO revisa el tablero y Orca, desbloquea agentes | movimiento del tablero |
+| Daily Scrum | PO revisa el tablero de Trello y Orca, desbloquea agentes | historial de movimientos del tablero |
 | Sprint Review | PO prueba el sistema levantado y acepta o rechaza cada HU | `review.md` |
 | Retrospectiva | Lo que falló se vuelve regla en `CLAUDE.md` o en un skill | `retro.md` + commits a `CLAUDE.md` |
 
@@ -314,6 +329,7 @@ consumados, sin lenguaje de "pendiente".
 | 2026-12-28 | Repo público en GitHub (principal) y GitLab (espejo) |
 | 2026-12-28 | CI con GitHub Actions desde el Sprint 0 (verifica cada PR de forma independiente al agente); CD en una fase posterior |
 | 2026-12-28 | Todo el proceso se documenta en `.md` dentro del repo |
+| 2026-12-28 | Tablero Scrum en Trello (conector de claude.ai) en lugar de GitHub Projects; GitHub sigue siendo la fuente de issues y PRs |
 
 ### Abiertas
 

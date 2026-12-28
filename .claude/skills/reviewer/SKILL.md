@@ -29,6 +29,7 @@ Tarea recibida: `$ARGUMENTS`
 
 - Editar archivos, hacer commits ni push.
 - Aprobar ni hacer merge: eso lo hace el Product Owner.
+- Mover tarjetas del tablero de Trello. Puedes leerlas para ver en qué etapa está la HU.
 
 ## Qué revisar, en este orden
 

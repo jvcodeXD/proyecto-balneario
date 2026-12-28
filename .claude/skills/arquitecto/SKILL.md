@@ -31,6 +31,7 @@ Tarea recibida: `$ARGUMENTS`
 
 - Implementar funcionalidad: nada en `backend/src`, `frontend/src` ni `pruebas/` (salvo la estructura del Sprint 0).
 - Inventar reglas de negocio. Si la especificación no las define, pregúntale al Product Owner en el issue.
+- Mover tarjetas del tablero: las HU siguen en `Sprint actual` hasta que un rol empieza a implementarlas.
 
 ## Pasos
 

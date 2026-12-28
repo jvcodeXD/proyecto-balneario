@@ -29,6 +29,37 @@ y detente.
 - Si el contrato, una prueba o la especificación te parecen incorrectos, **no los cambies**:
   comenta en el issue o PR con la evidencia y detente.
 
+### Tablero (Trello)
+
+El tablero Scrum está en **Trello**: <https://trello.com/b/378w97pk/proyecto-balneario>. Hay una tarjeta por HU,
+con el nombre `HU-NN: …` y un enlace a su issue `#N` en la descripción. El trabajo se sigue haciendo en GitHub
+(issues, PRs, comentarios). La tarjeta solo muestra en qué etapa va la HU.
+
+| Lista | Significa | Quién mueve la tarjeta ahí |
+|---|---|---|
+| Backlog | Product Backlog | — |
+| Sprint actual | La HU se eligió en la Sprint Planning | Product Owner |
+| En curso | Algún rol trabaja en una parte de la HU | El primer rol que empieza una parte de la HU |
+| En revisión | Cada parte de la HU (sección "Partes y responsables" del issue) tiene su PR abierto o integrado | El rol que abre el último PR que faltaba |
+| Terminado | Cumple la DoD y el Product Owner la aceptó | **Solo el Product Owner** |
+
+- Usa las herramientas del conector de Trello: `trelloSearch` (`search_cards` con `HU-NN` y el `boardIds`
+  de abajo) para encontrar la tarjeta, y `trelloWriteCard` (`move`, `add_comment`) para moverla y comentarla.
+- Cada vez que muevas una tarjeta, deja en ella un comentario con lo que hiciste y el enlace al PR o al issue.
+- Mueve solo la tarjeta de tu HU, solo hacia adelante y nunca a Terminado. No crees, renombres ni archives
+  tarjetas, ni les cambies etiquetas: eso lo hace el Product Owner.
+- Si en tu sesión no tienes acceso a Trello, no te detengas: termina tu tarea y escribe en tu comentario del
+  issue `Tablero: mover HU-NN a <lista>`, para que lo haga el Product Owner.
+
+| Objeto | Id (ARI) |
+|---|---|
+| Tablero | `ari:cloud:trello::board/workspace/6599bbfb2ddc4dfc5116d1ec/6b326cc8316ddd891b047120` |
+| Backlog | `ari:cloud:trello::list/workspace/6599bbfb2ddc4dfc5116d1ec/6b326d00aee5a059b91fe9a1` |
+| Sprint actual | `ari:cloud:trello::list/workspace/6599bbfb2ddc4dfc5116d1ec/6b326d018058c96469c998dd` |
+| En curso | `ari:cloud:trello::list/workspace/6599bbfb2ddc4dfc5116d1ec/6b326d01d571a99718bbfaaa` |
+| En revisión | `ari:cloud:trello::list/workspace/6599bbfb2ddc4dfc5116d1ec/6b326d029b91990405069556` |
+| Terminado | `ari:cloud:trello::list/workspace/6599bbfb2ddc4dfc5116d1ec/6b326d03c002ec0d26dd3f55` |
+
 ## 3. Stack
 
 | Capa | Tecnología |
