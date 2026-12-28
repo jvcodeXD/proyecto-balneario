@@ -98,6 +98,10 @@ proyecto-balneario/
 | Trabajo diario | Issues y PRs en GitHub | Tareas, revisiones y correcciones de cada HU |
 | Estado de cada HU | Tablero en Trello | En qué etapa está cada HU; su historial de movimientos sirve de evidencia del Daily Scrum |
 
+Lo que deciden el Product Owner y Claude fuera del trabajo de los agentes (este plan, la bitácora, las evidencias)
+se acumula en **una rama por hito** (`docs/preparacion`, `docs/sprint-0`, …) y entra a `main` en **un solo PR** al
+cerrar el hito. Así el historial de `main` muestra sobre todo el desarrollo.
+
 ---
 
 ## 3. Stack
@@ -253,6 +257,8 @@ Etiquetas de GitHub (issues y PRs): `epica:N`, `sprint:N`, `rol:<rol>`, `priorid
     que los agentes muevan las tarjetas.
 11. ✔ Proteger `main` en GitHub: todo cambio entra por PR y no se permite `--force`.
 12. ✔ Guardar las evidencias del cierre de la preparación en `docs/proceso/evidencias/`.
+13. ✔ Configurar Orca (Claude Code como agente por defecto, permisos en **Manual**) y comprobar que una
+    sesión de agente lee el tablero de Trello con el conector.
 
 ### Sprint 0 — Base técnica
 
@@ -331,10 +337,10 @@ consumados, sin lenguaje de "pendiente".
 | 2026-12-28 | CI con GitHub Actions desde el Sprint 0 (verifica cada PR de forma independiente al agente); CD en una fase posterior |
 | 2026-12-28 | Todo el proceso se documenta en `.md` dentro del repo |
 | 2026-12-28 | Tablero Scrum en Trello (conector de claude.ai) en lugar de GitHub Projects; GitHub sigue siendo la fuente de issues y PRs |
+| 2026-12-28 | El contrato OpenAPI se escribe a mano (contrato primero), no se genera desde el código: así el frontend y las pruebas empiezan antes que el backend |
+| 2026-12-28 | Un PR por hito para los documentos del Product Owner y Claude, en lugar de uno por decisión |
 
 ### Abiertas
 
-1. **Contrato OpenAPI:** se recomienda escribirlo a mano (contrato primero) en lugar de generarlo desde
-   el código, para que el frontend y las pruebas puedan empezar antes que el backend.
-2. **Declaración del uso de IA:** consultar con el tutor cómo se declara en el documento el uso de agentes
+1. **Declaración del uso de IA:** consultar con el tutor cómo se declara en el documento el uso de agentes
    de IA como equipo de desarrollo.
