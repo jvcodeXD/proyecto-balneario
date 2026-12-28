@@ -1,10 +1,14 @@
 #!/usr/bin/env bash
 # Guarda el estado de git y GitHub como evidencia en docs/proceso/evidencias/<carpeta>/.
-# Uso (desde la raíz del repo): bash docs/proceso/evidencias/capturar.sh 2026-12-28-preparacion
-# Solo lee: no cambia nada en el repo remoto. El estado de Trello lo genera Claude con el conector (trello.md).
+# Uso (desde la raíz del repo): bash docs/proceso/evidencias/capturar.sh 2026-12-28-preparacion [issue]
+# Si hay Google Chrome, también toma las capturas públicas de GitHub (issues, un issue de HU, la regla de main
+# y los PRs) en <carpeta>/capturas/. [issue] es el número del issue a capturar (por defecto, 8).
+# Solo lee: no cambia nada en el repo remoto. El estado de Trello lo genera Claude con el conector (trello.md);
+# las capturas de Trello y Orca las toma el Product Owner, porque el tablero es privado.
 set -euo pipefail
 
 carpeta="${1:?Indica la carpeta, por ejemplo: 2026-12-28-preparacion}"
+issue="${2:-8}"
 destino="docs/proceso/evidencias/$carpeta"
 repo="jvcodeXD/proyecto-balneario"
 mkdir -p "$destino/capturas"
@@ -91,3 +95,24 @@ git fetch -q --all
 } > "$destino/github.md"
 
 echo "Listo: $destino/git.md y $destino/github.md"
+
+# Capturas de GitHub: se abren sin sesión, así que solo muestran lo que ya es público.
+chrome="$(command -v google-chrome || command -v chromium || true)"
+if [ -z "$chrome" ]; then
+  echo "Sin Google Chrome: las capturas de GitHub hay que tomarlas a mano."
+  exit 0
+fi
+perfil="$(mktemp -d)"
+trap 'rm -rf "$perfil"' EXIT
+capturar() { # <archivo> <alto> <url>
+  "$chrome" --headless=new --disable-gpu --no-first-run --user-data-dir="$perfil" --hide-scrollbars \
+    --lang=es-ES --window-size="1400,$2" --virtual-time-budget=8000 \
+    --screenshot="$destino/capturas/$1" "$3" 2>/dev/null
+}
+web="https://github.com/$repo"
+capturar 03-github-issues.png 1700 "$web/issues"
+capturar 04-github-issue.png 1400 "$web/issues/$issue"
+regla="$(gh api "repos/$repo/rulesets" --jq '.[0].id // empty')"
+[ -n "$regla" ] && capturar 05-github-reglas-main.png 1000 "$web/rules/$regla"
+capturar 07-github-prs.png 1000 "$web/pulls?q=is%3Apr"
+echo "Listo: capturas de GitHub en $destino/capturas/"
